@@ -1,0 +1,18 @@
+{
+  "algo": "PPO",
+  "net_arch": [
+    256,
+    256
+  ],
+  "activation_fn": null,
+  "obs_norm": true,
+  "round_id": "rehearsal3",
+  "preset": null,
+  "env_hash": "86418bb18e2b",
+  "task": "landing",
+  "init_y": 800.0,
+  "score": -2.3044875000000196,
+  "steps": 1900000,
+  "saved_at": "2026-12-10T20:04:32+09:00",
+  "helper_version": "2026-11-17.v1"
+}

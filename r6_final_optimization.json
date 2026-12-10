@@ -1,0 +1,74 @@
+[
+  {
+    "mean_score": 93.37639098988544,
+    "std_score": 62.761334313216246,
+    "ranking_score": 87.10025755856381,
+    "success_rate": 61.66666666666667,
+    "experiment": "baseline",
+    "model_path": "./rocket\\checkpoints\\r6_advanced_optimization\\20261207_161111\\E_seed2\\checkpoint_2026120024_20261207_172634_700000_score_99.1.zip"
+  },
+  {
+    "mean_score": -0.24132083333333673,
+    "std_score": 0.08100197131945805,
+    "ranking_score": -0.24942103046528252,
+    "success_rate": 0.0,
+    "experiment": "A_large_seed2",
+    "net_arch": [
+      256,
+      256
+    ],
+    "learning_rate": 0.0003,
+    "gamma": 0.999,
+    "seed": 2,
+    "training_minutes": 16.449127615,
+    "model_path": "./rocket\\checkpoints\\r6_final_optimization\\20261207_174516\\A_large_seed2\\checkpoint_2026120024_20261207_175455_900000_score_-0.2.zip"
+  },
+  {
+    "mean_score": 35.07461950697202,
+    "std_score": 51.9205575794665,
+    "ranking_score": 29.88256374902537,
+    "success_rate": 21.333333333333336,
+    "experiment": "B_large_seed3",
+    "net_arch": [
+      256,
+      256
+    ],
+    "learning_rate": 0.0003,
+    "gamma": 0.999,
+    "seed": 3,
+    "training_minutes": 17.562632635000014,
+    "model_path": "./rocket\\checkpoints\\r6_final_optimization\\20261207_174516\\B_large_seed3\\checkpoint_2026120024_20261207_182020_1500000_score_32.7.zip"
+  },
+  {
+    "mean_score": -0.15937083333333368,
+    "std_score": 0.10718210644026678,
+    "ranking_score": -0.17008904397736035,
+    "success_rate": 0.0,
+    "experiment": "C_low_lr",
+    "net_arch": [
+      256,
+      256
+    ],
+    "learning_rate": 0.0001,
+    "gamma": 0.999,
+    "seed": 2,
+    "training_minutes": 16.12824990166667,
+    "model_path": "./rocket\\checkpoints\\r6_final_optimization\\20261207_174516\\C_low_lr\\checkpoint_2026120024_20261207_182149_50000_score_-0.1.zip"
+  },
+  {
+    "mean_score": 3.255956616278627,
+    "std_score": 14.50521345857373,
+    "ranking_score": 1.805435270421254,
+    "success_rate": 1.0,
+    "experiment": "D_medium_net",
+    "net_arch": [
+      128,
+      128
+    ],
+    "learning_rate": 0.0003,
+    "gamma": 0.999,
+    "seed": 2,
+    "training_minutes": 13.940977936666664,
+    "model_path": "./rocket\\checkpoints\\r6_final_optimization\\20261207_174516\\D_medium_net\\checkpoint_2026120024_20261207_185024_1350000_score_0.3.zip"
+  }
+]

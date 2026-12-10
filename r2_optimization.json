@@ -1,0 +1,16 @@
+[
+  {
+    "experiment": "A_scratch",
+    "mean_score": 84.42446572887532,
+    "success_rate": 72.0,
+    "training_minutes": 10.568012048333337,
+    "model_path": "./rocket\\checkpoints\\r2_optimization\\20261205_045732\\A_scratch\\checkpoint_2026120024_20261205_050703_900000_score_80.1.zip"
+  },
+  {
+    "experiment": "B_transfer",
+    "mean_score": 111.84258544443624,
+    "success_rate": 98.5,
+    "training_minutes": 10.489737108333339,
+    "model_path": "./rocket\\checkpoints\\r2_optimization\\20261205_045732\\B_transfer\\checkpoint_2026120024_20261205_051816_1800000_score_113.2.zip"
+  }
+]

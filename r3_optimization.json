@@ -1,0 +1,29 @@
+[
+  {
+    "mean_score": 116.11823759315446,
+    "std_score": 14.885238834118532,
+    "ranking_score": 114.6297137097426,
+    "success_rate": 98.66666666666667,
+    "experiment": "A_scratch",
+    "training_minutes": 10.235314805000023,
+    "model_path": "./rocket\\checkpoints\\r3_optimization\\20261205_052407\\A_scratch\\checkpoint_2026120024_20261205_053349_950000_score_117.7.zip"
+  },
+  {
+    "mean_score": 114.24235158866833,
+    "std_score": 9.320290132402942,
+    "ranking_score": 113.31032257542803,
+    "success_rate": 100.0,
+    "experiment": "B_transfer_R1",
+    "training_minutes": 10.274463238333313,
+    "model_path": "./rocket\\checkpoints\\r3_optimization\\20261205_052407\\B_transfer_R1\\checkpoint_2026120024_20261205_053919_1300000_score_116.2.zip"
+  },
+  {
+    "mean_score": -1.9081491666666626,
+    "std_score": 0.837737341269695,
+    "ranking_score": -1.991922900793632,
+    "success_rate": 0.0,
+    "experiment": "C_transfer_R2",
+    "training_minutes": 10.725342240000009,
+    "model_path": "./rocket\\checkpoints\\r3_optimization\\20261205_052407\\C_transfer_R2\\checkpoint_2026120024_20261205_055312_2550000_score_-2.0.zip"
+  }
+]

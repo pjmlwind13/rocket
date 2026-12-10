@@ -1,0 +1,26 @@
+[
+  {
+    "gamma": 0.95,
+    "mean_score": -2.076925000000003,
+    "success_rate": 0.0,
+    "training_minutes": 10.392254259999996
+  },
+  {
+    "gamma": 0.99,
+    "mean_score": 94.26839365551994,
+    "success_rate": 70.0,
+    "training_minutes": 9.213281706666264
+  },
+  {
+    "gamma": 0.995,
+    "mean_score": 90.3642935940579,
+    "success_rate": 80.0,
+    "training_minutes": 8.828516033334502
+  },
+  {
+    "gamma": 0.999,
+    "mean_score": 30.881186526491042,
+    "success_rate": 10.0,
+    "training_minutes": 8.757372186666665
+  }
+]

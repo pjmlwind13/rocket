@@ -1,0 +1,30 @@
+[
+  {
+    "mean_score": 137.58613564155272,
+    "std_score": 57.46825897161887,
+    "ranking_score": 131.83930974439082,
+    "success_rate": 83.33333333333334,
+    "experiment": "baseline",
+    "model_path": "./rocket\\checkpoints\\r5_optimization\\20261207_032318\\C_randomization\\checkpoint_2026120024_20261207_035051_550000_score_133.4.zip"
+  },
+  {
+    "mean_score": 19.969153622231882,
+    "std_score": 42.19048575427109,
+    "ranking_score": 15.750105046804773,
+    "success_rate": 10.0,
+    "experiment": "A_continue",
+    "seed": 0,
+    "training_minutes": 21.943669919999955,
+    "model_path": "./rocket\\checkpoints\\r5_final_optimization\\20261207_045207\\A_continue\\checkpoint_2026120024_20261207_051311_2450000_score_20.0.zip"
+  },
+  {
+    "mean_score": 115.77399356294276,
+    "std_score": 48.6561591915386,
+    "ranking_score": 110.9083776437889,
+    "success_rate": 75.66666666666667,
+    "experiment": "B_new_seed",
+    "seed": 1,
+    "training_minutes": 24.23090314500005,
+    "model_path": "./rocket\\checkpoints\\r5_final_optimization\\20261207_045207\\B_new_seed\\checkpoint_2026120024_20261207_053325_1550000_score_121.6.zip"
+  }
+]

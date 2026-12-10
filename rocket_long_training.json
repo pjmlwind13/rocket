@@ -1,0 +1,1911 @@
+{
+  "baselines": {
+    "rehearsal3": {
+      "model_path": "./rocket\\checkpoints\\rehearsal3_optimization\\20261210_161647\\A_speed40\\checkpoint_2026120024_20261210_162458_750000_score_49.5.zip",
+      "round_id": "rehearsal3",
+      "mean_score": 51.103564326262465,
+      "std_score": 50.355677755907415,
+      "ranking_score": 46.06799655067172,
+      "success_rate": 28.666666666666668,
+      "experiment": "baseline"
+    },
+    "playground5": {
+      "model_path": "C:\\RocketProject\\rocket\\checkpoints\\r5_optimization\\20261207_032318\\C_randomization\\checkpoint_2026120024_20261207_035051_550000_score_133.4.zip",
+      "round_id": "playground5",
+      "mean_score": 133.10540342862672,
+      "std_score": 59.48505462768124,
+      "ranking_score": 127.15689796585859,
+      "success_rate": 82.33333333333334,
+      "experiment": "baseline"
+    },
+    "playground6": {
+      "model_path": "C:\\RocketProject\\rocket\\checkpoints\\r6_advanced_optimization\\20261207_161111\\E_seed2\\checkpoint_2026120024_20261207_172634_700000_score_99.1.zip",
+      "round_id": "playground6",
+      "mean_score": 95.17971672828767,
+      "std_score": 58.227461944654955,
+      "ranking_score": 89.35697053382218,
+      "success_rate": 65.33333333333333,
+      "experiment": "baseline"
+    }
+  },
+  "experiments": [
+    {
+      "experiment": "A_rehearsal3_default_PPO",
+      "settings": {
+        "name": "A_rehearsal3_default_PPO",
+        "round": "rehearsal3",
+        "steps": 2000000,
+        "net": [
+          256,
+          256
+        ],
+        "batch": 256,
+        "entropy": 0.01,
+        "seed": 0,
+        "resume": null,
+        "overrides": {
+          "reward": {
+            "shaping_w_speed": 40.0
+          }
+        }
+      },
+      "elapsed_minutes": 17.61645543666667,
+      "stage1": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195151_300000_score_-0.2.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -0.20540624999999743,
+          "std_score": 0.0788334614769432,
+          "ranking_score": -0.21328959614769175,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195105_200000_score_-0.5.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -0.3985312499999974,
+          "std_score": 0.12292140765926428,
+          "ranking_score": -0.41082339076592383,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195323_500000_score_-0.6.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -0.6450187499999562,
+          "std_score": 0.18073145986777125,
+          "ranking_score": -0.6630918959867333,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195238_400000_score_-0.6.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -0.6416562499999705,
+          "std_score": 0.06967205966840195,
+          "ranking_score": -0.6486234559668107,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195022_100000_score_-0.9.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -0.972768749999961,
+          "std_score": 0.6316686739984106,
+          "ranking_score": -1.035935617399802,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195411_600000_score_-1.4.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -1.416612499999991,
+          "std_score": 0.48762275361575724,
+          "ranking_score": -1.4653747753615667,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195945_1300000_score_-1.6.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -1.7667249999999994,
+          "std_score": 0.48867109913007434,
+          "ranking_score": -1.8155921099130068,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_200209_1600000_score_-1.8.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -1.7769500000000684,
+          "std_score": 0.2868859322536087,
+          "ranking_score": -1.8056385932254293,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195459_700000_score_-1.8.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -1.827606249999952,
+          "std_score": 0.29954713155604284,
+          "ranking_score": -1.8575609631555563,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_200121_1500000_score_-1.9.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -1.9536499999999883,
+          "std_score": 0.2543925350221504,
+          "ranking_score": -1.9790892535022033,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195722_1000000_score_-2.0.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -2.0134249999999607,
+          "std_score": 0.09481350444425221,
+          "ranking_score": -2.022906350444386,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195809_1100000_score_-2.1.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -2.089362500000008,
+          "std_score": 0.07050097406241149,
+          "ranking_score": -2.0964125974062493,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195857_1200000_score_-2.1.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -2.0916562499999416,
+          "std_score": 0.029151044551397814,
+          "ranking_score": -2.0945713544550815,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195547_800000_score_-2.1.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -2.148387499999992,
+          "std_score": 0.04929065422317868,
+          "ranking_score": -2.15331656542231,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_200033_1400000_score_-2.1.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -2.0356187499999745,
+          "std_score": 0.527976875640333,
+          "ranking_score": -2.0884164375640077,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195634_900000_score_-2.2.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -2.196193749999983,
+          "std_score": 0.1460903881966013,
+          "ranking_score": -2.210802788819643,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_200256_1700000_score_-2.2.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -2.188993749999931,
+          "std_score": 0.14347725742581893,
+          "ranking_score": -2.203341475742513,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_200344_1800000_score_-2.3.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -2.3149562500000087,
+          "std_score": 0.39772740306447285,
+          "ranking_score": -2.354728990306456,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_200432_1900000_score_-2.3.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -2.240437500000058,
+          "std_score": 0.1495212855875009,
+          "ranking_score": -2.2553896285588078,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_200519_2000000_score_-2.5.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -2.388662500000058,
+          "std_score": 0.43810377106200465,
+          "ranking_score": -2.4324728771062585,
+          "success_rate": 0.0
+        }
+      ],
+      "stage2": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195151_300000_score_-0.2.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -0.2122274999999954,
+          "std_score": 0.08250372033277582,
+          "ranking_score": -0.220477872033273,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195105_200000_score_-0.5.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -0.43192999999999376,
+          "std_score": 0.12895684394400234,
+          "ranking_score": -0.444825684394394,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195238_400000_score_-0.6.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -0.6265874999999704,
+          "std_score": 0.07378219953857307,
+          "ranking_score": -0.6339657199538278,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195323_500000_score_-0.6.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -0.6174824999999575,
+          "std_score": 0.171440533622444,
+          "ranking_score": -0.634626553362202,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195022_100000_score_-0.9.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -1.0038099999999606,
+          "std_score": 0.6765089736285639,
+          "ranking_score": -1.071460897362817,
+          "success_rate": 0.0
+        }
+      ],
+      "stage3": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195151_300000_score_-0.2.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -0.21783249999999466,
+          "std_score": 0.08561841255681465,
+          "ranking_score": -0.22639434125567612,
+          "success_rate": 0.0,
+          "experiment": "A_rehearsal3_default_PPO"
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195105_200000_score_-0.5.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -0.4137866795242113,
+          "std_score": 0.3074867023738675,
+          "ranking_score": -0.44453534976159803,
+          "success_rate": 0.0,
+          "experiment": "A_rehearsal3_default_PPO"
+        }
+      ],
+      "best": {
+        "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\A_rehearsal3_default_PPO\\checkpoint_2026120024_20261210_195151_300000_score_-0.2.zip",
+        "round_id": "rehearsal3",
+        "mean_score": -0.21783249999999466,
+        "std_score": 0.08561841255681465,
+        "ranking_score": -0.22639434125567612,
+        "success_rate": 0.0,
+        "experiment": "A_rehearsal3_default_PPO"
+      }
+    },
+    {
+      "experiment": "B_rehearsal3_transfer_R4",
+      "settings": {
+        "name": "B_rehearsal3_transfer_R4",
+        "round": "rehearsal3",
+        "steps": 2000000,
+        "net": [
+          64,
+          64
+        ],
+        "batch": 64,
+        "entropy": 0.0,
+        "seed": 0,
+        "resume": "./rocket\\checkpoints\\r4_optimization\\20261205_204253\\D_combined\\checkpoint_2026120024_20261205_212138_700000_score_175.4.zip",
+        "overrides": {
+          "reward": {
+            "shaping_w_speed": 40.0
+          }
+        }
+      },
+      "elapsed_minutes": 22.30294150333333,
+      "stage1": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_202625_2600000_score_100.5.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 110.14164851928405,
+          "std_score": 59.23766251889101,
+          "ranking_score": 104.21788226739494,
+          "success_rate": 72.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_201714_1700000_score_96.5.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 70.291936210205,
+          "std_score": 57.820910329394835,
+          "ranking_score": 64.5098451772655,
+          "success_rate": 47.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_202523_2500000_score_91.6.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 90.69200117165002,
+          "std_score": 63.174509560097,
+          "ranking_score": 84.37455021564031,
+          "success_rate": 57.49999999999999
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_201214_1200000_score_91.6.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 110.13825764767785,
+          "std_score": 57.95795561951864,
+          "ranking_score": 104.34246208572598,
+          "success_rate": 75.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_201314_1300000_score_90.9.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 85.23186007352578,
+          "std_score": 53.4210601858513,
+          "ranking_score": 79.88975405494065,
+          "success_rate": 60.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_201914_1900000_score_78.5.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 58.172113423100114,
+          "std_score": 54.24287183138302,
+          "ranking_score": 52.74782623996181,
+          "success_rate": 37.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_201414_1400000_score_74.9.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 93.8813118608508,
+          "std_score": 56.18519167755472,
+          "ranking_score": 88.26279269309532,
+          "success_rate": 65.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_202727_2700000_score_74.2.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 74.99940916735764,
+          "std_score": 60.08096426987595,
+          "ranking_score": 68.99131274037005,
+          "success_rate": 50.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_201514_1500000_score_72.8.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 98.48764564017273,
+          "std_score": 62.22725976491984,
+          "ranking_score": 92.26491966368074,
+          "success_rate": 65.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_202422_2400000_score_68.3.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 77.9482767478929,
+          "std_score": 66.49123849854686,
+          "ranking_score": 71.29915289803822,
+          "success_rate": 52.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_202219_2200000_score_60.7.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 59.87709271312955,
+          "std_score": 65.64610249202669,
+          "ranking_score": 53.312482463926884,
+          "success_rate": 37.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_202016_2000000_score_52.8.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 57.93042457640417,
+          "std_score": 53.018437615399904,
+          "ranking_score": 52.62858081486418,
+          "success_rate": 32.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_201814_1800000_score_51.0.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 59.950144655727655,
+          "std_score": 53.599862644343546,
+          "ranking_score": 54.5901583912933,
+          "success_rate": 37.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_202321_2300000_score_44.6.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 54.65433609331286,
+          "std_score": 58.97014688711009,
+          "ranking_score": 48.757321404601846,
+          "success_rate": 37.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_202118_2100000_score_41.0.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 71.20374735549996,
+          "std_score": 55.72982536706304,
+          "ranking_score": 65.63076481879365,
+          "success_rate": 47.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_201114_1100000_score_38.7.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 46.406643633524745,
+          "std_score": 54.40089177299218,
+          "ranking_score": 40.96655445622552,
+          "success_rate": 30.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_201614_1600000_score_29.7.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 43.7779897198952,
+          "std_score": 53.72028330675192,
+          "ranking_score": 38.40596138922001,
+          "success_rate": 27.500000000000004
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_201014_1000000_score_12.3.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 20.37982962383317,
+          "std_score": 35.622742260590535,
+          "ranking_score": 16.817555397774118,
+          "success_rate": 12.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_200915_900000_score_0.7.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 21.337476310316543,
+          "std_score": 41.973550762639405,
+          "ranking_score": 17.1401212340526,
+          "success_rate": 15.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_200815_800000_score_0.4.zip",
+          "round_id": "rehearsal3",
+          "mean_score": -1.631949999999934,
+          "std_score": 0.812055157455424,
+          "ranking_score": -1.7131555157454765,
+          "success_rate": 0.0
+        }
+      ],
+      "stage2": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_201214_1200000_score_91.6.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 104.16078063083481,
+          "std_score": 58.40729622756116,
+          "ranking_score": 98.32005100807869,
+          "success_rate": 72.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_202625_2600000_score_100.5.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 113.40789915696982,
+          "std_score": 53.63439402913934,
+          "ranking_score": 108.04445975405588,
+          "success_rate": 77.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_201514_1500000_score_72.8.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 93.20921232743179,
+          "std_score": 64.265493868258,
+          "ranking_score": 86.78266294060599,
+          "success_rate": 61.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_201414_1400000_score_74.9.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 86.40861031085566,
+          "std_score": 58.592761189640626,
+          "ranking_score": 80.5493341918916,
+          "success_rate": 56.99999999999999
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_202523_2500000_score_91.6.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 88.67007851501445,
+          "std_score": 64.75231180391819,
+          "ranking_score": 82.19484733462264,
+          "success_rate": 56.99999999999999
+        }
+      ],
+      "stage3": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_202625_2600000_score_100.5.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 113.12901947650136,
+          "std_score": 55.598081462079335,
+          "ranking_score": 107.56921133029343,
+          "success_rate": 74.0,
+          "experiment": "B_rehearsal3_transfer_R4"
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_201214_1200000_score_91.6.zip",
+          "round_id": "rehearsal3",
+          "mean_score": 99.46806801680981,
+          "std_score": 57.426632035375995,
+          "ranking_score": 93.7254048132722,
+          "success_rate": 70.66666666666667,
+          "experiment": "B_rehearsal3_transfer_R4"
+        }
+      ],
+      "best": {
+        "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_202625_2600000_score_100.5.zip",
+        "round_id": "rehearsal3",
+        "mean_score": 113.12901947650136,
+        "std_score": 55.598081462079335,
+        "ranking_score": 107.56921133029343,
+        "success_rate": 74.0,
+        "experiment": "B_rehearsal3_transfer_R4"
+      }
+    },
+    {
+      "experiment": "C_R5_large_exploration",
+      "settings": {
+        "name": "C_R5_large_exploration",
+        "round": "playground5",
+        "steps": 3000000,
+        "net": [
+          256,
+          256
+        ],
+        "batch": 256,
+        "entropy": 0.01,
+        "seed": 0,
+        "resume": null,
+        "overrides": {
+          "reward": {
+            "shaping_w_speed": 40.0
+          },
+          "wind": {
+            "max_speed": 12.0
+          }
+        }
+      },
+      "elapsed_minutes": 27.025844438333333,
+      "stage1": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203602_800000_score_127.1.zip",
+          "round_id": "playground5",
+          "mean_score": 109.56210407621985,
+          "std_score": 56.3978095034375,
+          "ranking_score": 103.9223231258761,
+          "success_rate": 75.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203825_1100000_score_122.5.zip",
+          "round_id": "playground5",
+          "mean_score": 137.08216534212178,
+          "std_score": 40.896836227653964,
+          "ranking_score": 132.9924817193564,
+          "success_rate": 87.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_204627_2100000_score_118.0.zip",
+          "round_id": "playground5",
+          "mean_score": 103.50238053995639,
+          "std_score": 53.24687659000694,
+          "ranking_score": 98.1776928809557,
+          "success_rate": 67.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_204403_1800000_score_114.9.zip",
+          "round_id": "playground5",
+          "mean_score": 105.2369201794704,
+          "std_score": 54.889466090044245,
+          "ranking_score": 99.74797357046597,
+          "success_rate": 70.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203913_1200000_score_111.1.zip",
+          "round_id": "playground5",
+          "mean_score": 95.20867064816416,
+          "std_score": 57.93726448865811,
+          "ranking_score": 89.41494419929835,
+          "success_rate": 57.49999999999999
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_204936_2500000_score_110.5.zip",
+          "round_id": "playground5",
+          "mean_score": 113.55117619285683,
+          "std_score": 62.46336415028952,
+          "ranking_score": 107.30483977782788,
+          "success_rate": 72.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203335_500000_score_104.2.zip",
+          "round_id": "playground5",
+          "mean_score": 113.23968078675885,
+          "std_score": 71.07576158791151,
+          "ranking_score": 106.1321046279677,
+          "success_rate": 72.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203513_700000_score_102.3.zip",
+          "round_id": "playground5",
+          "mean_score": 83.61761059175461,
+          "std_score": 71.62711766790063,
+          "ranking_score": 76.45489882496454,
+          "success_rate": 55.00000000000001
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203738_1000000_score_92.5.zip",
+          "round_id": "playground5",
+          "mean_score": 72.67685027355576,
+          "std_score": 68.11429970801308,
+          "ranking_score": 65.86542030275444,
+          "success_rate": 40.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203649_900000_score_92.4.zip",
+          "round_id": "playground5",
+          "mean_score": 68.36259039057754,
+          "std_score": 53.47781653172336,
+          "ranking_score": 63.014808737405204,
+          "success_rate": 42.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203246_400000_score_87.7.zip",
+          "round_id": "playground5",
+          "mean_score": 76.28592929675939,
+          "std_score": 52.590904648644816,
+          "ranking_score": 71.0268388318949,
+          "success_rate": 47.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_204716_2200000_score_76.4.zip",
+          "round_id": "playground5",
+          "mean_score": 53.364042541552614,
+          "std_score": 50.257813919691586,
+          "ranking_score": 48.33826114958345,
+          "success_rate": 27.500000000000004
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203424_600000_score_76.2.zip",
+          "round_id": "playground5",
+          "mean_score": 42.88404600731609,
+          "std_score": 71.79931915074253,
+          "ranking_score": 35.70411409224183,
+          "success_rate": 27.500000000000004
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203157_300000_score_74.9.zip",
+          "round_id": "playground5",
+          "mean_score": 68.95111467497834,
+          "std_score": 70.64331159677754,
+          "ranking_score": 61.886783515300586,
+          "success_rate": 40.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_205241_2900000_score_72.9.zip",
+          "round_id": "playground5",
+          "mean_score": 63.03049670487625,
+          "std_score": 63.340994342106924,
+          "ranking_score": 56.69639727066556,
+          "success_rate": 40.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_204540_2000000_score_68.4.zip",
+          "round_id": "playground5",
+          "mean_score": 85.02136575792886,
+          "std_score": 54.15593331466023,
+          "ranking_score": 79.60577242646283,
+          "success_rate": 52.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_204314_1700000_score_67.3.zip",
+          "round_id": "playground5",
+          "mean_score": 73.76921333366353,
+          "std_score": 52.62539973110209,
+          "ranking_score": 68.50667336055332,
+          "success_rate": 42.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_205326_3000000_score_65.7.zip",
+          "round_id": "playground5",
+          "mean_score": 47.499221961460826,
+          "std_score": 58.24987401275545,
+          "ranking_score": 41.67423456018528,
+          "success_rate": 25.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_204804_2300000_score_64.0.zip",
+          "round_id": "playground5",
+          "mean_score": 59.90749343905151,
+          "std_score": 54.68209869482984,
+          "ranking_score": 54.43928356956852,
+          "success_rate": 32.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_204849_2400000_score_62.5.zip",
+          "round_id": "playground5",
+          "mean_score": 53.15099495547105,
+          "std_score": 69.77803970093152,
+          "ranking_score": 46.1731909853779,
+          "success_rate": 32.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_204451_1900000_score_62.5.zip",
+          "round_id": "playground5",
+          "mean_score": 72.09898035264348,
+          "std_score": 60.30845647540748,
+          "ranking_score": 66.06813470510274,
+          "success_rate": 42.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_205022_2600000_score_58.7.zip",
+          "round_id": "playground5",
+          "mean_score": 65.17943645950963,
+          "std_score": 62.38875429667064,
+          "ranking_score": 58.94056102984257,
+          "success_rate": 40.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_205109_2700000_score_57.9.zip",
+          "round_id": "playground5",
+          "mean_score": 56.031219730175565,
+          "std_score": 56.737144189490955,
+          "ranking_score": 50.35750531122647,
+          "success_rate": 27.500000000000004
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_204050_1400000_score_55.0.zip",
+          "round_id": "playground5",
+          "mean_score": 36.81004961234788,
+          "std_score": 27.661505476174632,
+          "ranking_score": 34.04389906473042,
+          "success_rate": 10.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_204002_1300000_score_51.1.zip",
+          "round_id": "playground5",
+          "mean_score": 65.71028195133992,
+          "std_score": 55.85074676498225,
+          "ranking_score": 60.1252072748417,
+          "success_rate": 40.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_204226_1600000_score_49.0.zip",
+          "round_id": "playground5",
+          "mean_score": 55.654671475662965,
+          "std_score": 54.798979007413834,
+          "ranking_score": 50.17477357492158,
+          "success_rate": 32.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_204139_1500000_score_43.1.zip",
+          "round_id": "playground5",
+          "mean_score": 58.60958120053279,
+          "std_score": 48.59957668295515,
+          "ranking_score": 53.74962353223727,
+          "success_rate": 27.500000000000004
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203109_200000_score_33.6.zip",
+          "round_id": "playground5",
+          "mean_score": 33.97251598833378,
+          "std_score": 42.21130402444315,
+          "ranking_score": 29.751385585889466,
+          "success_rate": 12.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_205154_2800000_score_33.2.zip",
+          "round_id": "playground5",
+          "mean_score": 42.020728159785975,
+          "std_score": 49.38485190649273,
+          "ranking_score": 37.0822429691367,
+          "success_rate": 22.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203021_100000_score_1.4.zip",
+          "round_id": "playground5",
+          "mean_score": 2.3765845249309314,
+          "std_score": 8.226047916802834,
+          "ranking_score": 1.553979733250648,
+          "success_rate": 0.0
+        }
+      ],
+      "stage2": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203825_1100000_score_122.5.zip",
+          "round_id": "playground5",
+          "mean_score": 134.26004089354575,
+          "std_score": 43.92950630991888,
+          "ranking_score": 129.86709026255386,
+          "success_rate": 85.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_204936_2500000_score_110.5.zip",
+          "round_id": "playground5",
+          "mean_score": 100.60103010761961,
+          "std_score": 67.34649101500659,
+          "ranking_score": 93.86638100611894,
+          "success_rate": 65.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203335_500000_score_104.2.zip",
+          "round_id": "playground5",
+          "mean_score": 115.92900257372727,
+          "std_score": 68.59322496669813,
+          "ranking_score": 109.06968007705746,
+          "success_rate": 75.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203602_800000_score_127.1.zip",
+          "round_id": "playground5",
+          "mean_score": 117.31747025933343,
+          "std_score": 52.17278791047049,
+          "ranking_score": 112.10019146828638,
+          "success_rate": 81.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_204403_1800000_score_114.9.zip",
+          "round_id": "playground5",
+          "mean_score": 111.44257731358317,
+          "std_score": 53.75892697791271,
+          "ranking_score": 106.0666846157919,
+          "success_rate": 73.0
+        }
+      ],
+      "stage3": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203825_1100000_score_122.5.zip",
+          "round_id": "playground5",
+          "mean_score": 134.37766127776302,
+          "std_score": 42.47732520583014,
+          "ranking_score": 130.12992875718,
+          "success_rate": 85.66666666666667,
+          "experiment": "C_R5_large_exploration"
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203602_800000_score_127.1.zip",
+          "round_id": "playground5",
+          "mean_score": 121.44884410425061,
+          "std_score": 50.50217951758727,
+          "ranking_score": 116.39862615249189,
+          "success_rate": 82.33333333333334,
+          "experiment": "C_R5_large_exploration"
+        }
+      ],
+      "best": {
+        "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\C_R5_large_exploration\\checkpoint_2026120024_20261210_203825_1100000_score_122.5.zip",
+        "round_id": "playground5",
+        "mean_score": 134.37766127776302,
+        "std_score": 42.47732520583014,
+        "ranking_score": 130.12992875718,
+        "success_rate": 85.66666666666667,
+        "experiment": "C_R5_large_exploration"
+      }
+    },
+    {
+      "experiment": "D_R5_small_exploration",
+      "settings": {
+        "name": "D_R5_small_exploration",
+        "round": "playground5",
+        "steps": 3000000,
+        "net": [
+          64,
+          64
+        ],
+        "batch": 256,
+        "entropy": 0.01,
+        "seed": 0,
+        "resume": null,
+        "overrides": {
+          "reward": {
+            "shaping_w_speed": 40.0
+          },
+          "wind": {
+            "max_speed": 12.0
+          }
+        }
+      },
+      "elapsed_minutes": 24.213303581666665,
+      "stage1": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210854_1700000_score_157.4.zip",
+          "round_id": "playground5",
+          "mean_score": 139.383933625788,
+          "std_score": 67.86686929457535,
+          "ranking_score": 132.59724669633044,
+          "success_rate": 77.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210643_1400000_score_153.9.zip",
+          "round_id": "playground5",
+          "mean_score": 139.0594699690532,
+          "std_score": 70.65321639704129,
+          "ranking_score": 131.99414832934906,
+          "success_rate": 80.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_211640_2800000_score_141.8.zip",
+          "round_id": "playground5",
+          "mean_score": 119.19277396592882,
+          "std_score": 48.40751218556725,
+          "ranking_score": 114.3520227473721,
+          "success_rate": 77.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210305_900000_score_139.7.zip",
+          "round_id": "playground5",
+          "mean_score": 142.65537153172298,
+          "std_score": 32.95408277509458,
+          "ranking_score": 139.3599632542135,
+          "success_rate": 92.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210517_1200000_score_139.2.zip",
+          "round_id": "playground5",
+          "mean_score": 112.63655552475885,
+          "std_score": 68.62988726697341,
+          "ranking_score": 105.77356679806151,
+          "success_rate": 62.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_211147_2100000_score_137.9.zip",
+          "round_id": "playground5",
+          "mean_score": 133.61150826248144,
+          "std_score": 52.36289493323857,
+          "ranking_score": 128.37521876915758,
+          "success_rate": 87.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_211810_3000000_score_137.3.zip",
+          "round_id": "playground5",
+          "mean_score": 119.57525868997477,
+          "std_score": 45.116189390964784,
+          "ranking_score": 115.0636397508783,
+          "success_rate": 82.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210938_1800000_score_133.8.zip",
+          "round_id": "playground5",
+          "mean_score": 144.14262007739384,
+          "std_score": 55.32523986565626,
+          "ranking_score": 138.61009609082822,
+          "success_rate": 87.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210727_1500000_score_127.2.zip",
+          "round_id": "playground5",
+          "mean_score": 107.50992840508543,
+          "std_score": 71.40012262091427,
+          "ranking_score": 100.369916142994,
+          "success_rate": 70.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210054_600000_score_125.3.zip",
+          "round_id": "playground5",
+          "mean_score": 131.39508721735208,
+          "std_score": 55.04418465028554,
+          "ranking_score": 125.89066875232353,
+          "success_rate": 82.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210433_1100000_score_117.3.zip",
+          "round_id": "playground5",
+          "mean_score": 116.28816878497096,
+          "std_score": 67.26363902887121,
+          "ranking_score": 109.56180488208385,
+          "success_rate": 72.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_211106_2000000_score_112.7.zip",
+          "round_id": "playground5",
+          "mean_score": 107.51230910817529,
+          "std_score": 53.42123640861157,
+          "ranking_score": 102.17018546731413,
+          "success_rate": 72.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_211226_2200000_score_99.2.zip",
+          "round_id": "playground5",
+          "mean_score": 96.50530124449895,
+          "std_score": 55.34178412566947,
+          "ranking_score": 90.971122831932,
+          "success_rate": 57.49999999999999
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210811_1600000_score_92.2.zip",
+          "round_id": "playground5",
+          "mean_score": 79.87969504359548,
+          "std_score": 61.431651421382014,
+          "ranking_score": 73.73652990145727,
+          "success_rate": 50.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210600_1300000_score_92.1.zip",
+          "round_id": "playground5",
+          "mean_score": 100.531851147834,
+          "std_score": 63.27353200629336,
+          "ranking_score": 94.20449794720467,
+          "success_rate": 65.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_211021_1900000_score_82.3.zip",
+          "round_id": "playground5",
+          "mean_score": 60.35127929792729,
+          "std_score": 72.65470863086394,
+          "ranking_score": 53.0858084348409,
+          "success_rate": 40.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_211725_2900000_score_79.6.zip",
+          "round_id": "playground5",
+          "mean_score": 74.61523751272446,
+          "std_score": 69.59752212690647,
+          "ranking_score": 67.65548530003382,
+          "success_rate": 47.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210011_500000_score_78.1.zip",
+          "round_id": "playground5",
+          "mean_score": 78.22916148706416,
+          "std_score": 62.03369188827832,
+          "ranking_score": 72.02579229823633,
+          "success_rate": 50.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_211427_2500000_score_76.3.zip",
+          "round_id": "playground5",
+          "mean_score": 61.719106708257776,
+          "std_score": 61.22910876315677,
+          "ranking_score": 55.5961958319421,
+          "success_rate": 35.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_211556_2700000_score_70.3.zip",
+          "round_id": "playground5",
+          "mean_score": 88.51220556854545,
+          "std_score": 73.08208411167502,
+          "ranking_score": 81.20399715737796,
+          "success_rate": 55.00000000000001
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_211347_2400000_score_68.2.zip",
+          "round_id": "playground5",
+          "mean_score": 81.60875652926435,
+          "std_score": 64.34309800439077,
+          "ranking_score": 75.17444672882527,
+          "success_rate": 57.49999999999999
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_211510_2600000_score_65.5.zip",
+          "round_id": "playground5",
+          "mean_score": 73.03638032315345,
+          "std_score": 64.47598684680231,
+          "ranking_score": 66.58878163847322,
+          "success_rate": 45.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210221_800000_score_54.5.zip",
+          "round_id": "playground5",
+          "mean_score": 45.87745162945303,
+          "std_score": 34.18231102896224,
+          "ranking_score": 42.459220526556805,
+          "success_rate": 15.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210138_700000_score_45.8.zip",
+          "round_id": "playground5",
+          "mean_score": 51.64053958416976,
+          "std_score": 41.77348208498088,
+          "ranking_score": 47.46319137567167,
+          "success_rate": 25.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_211307_2300000_score_42.9.zip",
+          "round_id": "playground5",
+          "mean_score": 40.528426557489446,
+          "std_score": 47.69335857425228,
+          "ranking_score": 35.75909070006422,
+          "success_rate": 20.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210349_1000000_score_36.4.zip",
+          "round_id": "playground5",
+          "mean_score": 54.29545349557692,
+          "std_score": 67.82782168044201,
+          "ranking_score": 47.51267132753272,
+          "success_rate": 40.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_205927_400000_score_11.3.zip",
+          "round_id": "playground5",
+          "mean_score": 12.197772370179909,
+          "std_score": 10.743241053690712,
+          "ranking_score": 11.123448264810838,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_205844_300000_score_6.9.zip",
+          "round_id": "playground5",
+          "mean_score": 4.869109621748629,
+          "std_score": 10.893787526720384,
+          "ranking_score": 3.779730869076591,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_205717_100000_score_-0.4.zip",
+          "round_id": "playground5",
+          "mean_score": -0.3587187499999926,
+          "std_score": 0.12249098420266087,
+          "ranking_score": -0.3709678484202587,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_205800_200000_score_-0.8.zip",
+          "round_id": "playground5",
+          "mean_score": -0.7639687499999768,
+          "std_score": 0.430031641958988,
+          "ranking_score": -0.8069719141958756,
+          "success_rate": 0.0
+        }
+      ],
+      "stage2": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210305_900000_score_139.7.zip",
+          "round_id": "playground5",
+          "mean_score": 142.66766391301263,
+          "std_score": 35.091321794228215,
+          "ranking_score": 139.1585317335898,
+          "success_rate": 94.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210938_1800000_score_133.8.zip",
+          "round_id": "playground5",
+          "mean_score": 141.18839324797307,
+          "std_score": 57.234347834493796,
+          "ranking_score": 135.46495846452368,
+          "success_rate": 86.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210854_1700000_score_157.4.zip",
+          "round_id": "playground5",
+          "mean_score": 144.35007834794365,
+          "std_score": 59.60410335228972,
+          "ranking_score": 138.38966801271468,
+          "success_rate": 82.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210643_1400000_score_153.9.zip",
+          "round_id": "playground5",
+          "mean_score": 150.68223833291037,
+          "std_score": 58.49832826363381,
+          "ranking_score": 144.832405506547,
+          "success_rate": 87.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_211147_2100000_score_137.9.zip",
+          "round_id": "playground5",
+          "mean_score": 131.13983682910148,
+          "std_score": 51.61327179673339,
+          "ranking_score": 125.97850964942815,
+          "success_rate": 86.0
+        }
+      ],
+      "stage3": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210643_1400000_score_153.9.zip",
+          "round_id": "playground5",
+          "mean_score": 145.99925962636487,
+          "std_score": 63.56844489596972,
+          "ranking_score": 139.6424151367679,
+          "success_rate": 84.0,
+          "experiment": "D_R5_small_exploration"
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210305_900000_score_139.7.zip",
+          "round_id": "playground5",
+          "mean_score": 142.4451918913507,
+          "std_score": 36.43196427590316,
+          "ranking_score": 138.8019954637604,
+          "success_rate": 92.66666666666666,
+          "experiment": "D_R5_small_exploration"
+        }
+      ],
+      "best": {
+        "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210643_1400000_score_153.9.zip",
+        "round_id": "playground5",
+        "mean_score": 145.99925962636487,
+        "std_score": 63.56844489596972,
+        "ranking_score": 139.6424151367679,
+        "success_rate": 84.0,
+        "experiment": "D_R5_small_exploration"
+      }
+    },
+    {
+      "experiment": "E_R6_large_exploration",
+      "settings": {
+        "name": "E_R6_large_exploration",
+        "round": "playground6",
+        "steps": 3000000,
+        "net": [
+          256,
+          256
+        ],
+        "batch": 256,
+        "entropy": 0.01,
+        "seed": 2,
+        "resume": null,
+        "overrides": {}
+      },
+      "elapsed_minutes": 27.660795075000003,
+      "stage1": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_212136_100000_score_-0.6.zip",
+          "round_id": "playground6",
+          "mean_score": -0.5672000000000023,
+          "std_score": 0.1629083158558834,
+          "ranking_score": -0.5834908315855906,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_213854_2200000_score_-1.4.zip",
+          "round_id": "playground6",
+          "mean_score": -1.435631249999999,
+          "std_score": 0.56360663362042,
+          "ranking_score": -1.491991913362041,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_213944_2300000_score_-1.5.zip",
+          "round_id": "playground6",
+          "mean_score": -1.529493749999975,
+          "std_score": 0.5829204236200839,
+          "ranking_score": -1.5877857923619834,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_212224_200000_score_-1.5.zip",
+          "round_id": "playground6",
+          "mean_score": -1.6246132536582876,
+          "std_score": 1.483602879892535,
+          "ranking_score": -1.772973541647541,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_212722_800000_score_-1.7.zip",
+          "round_id": "playground6",
+          "mean_score": -1.5596812499999984,
+          "std_score": 0.8940651769227681,
+          "ranking_score": -1.6490877676922753,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_212402_400000_score_-1.7.zip",
+          "round_id": "playground6",
+          "mean_score": -1.642187500000041,
+          "std_score": 0.43490858863525983,
+          "ranking_score": -1.6856783588635669,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_212452_500000_score_-1.9.zip",
+          "round_id": "playground6",
+          "mean_score": -1.8547499999999841,
+          "std_score": 0.6785086886879031,
+          "ranking_score": -1.9226008688687743,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_213715_2000000_score_-2.0.zip",
+          "round_id": "playground6",
+          "mean_score": -2.1713999999999833,
+          "std_score": 0.2669042829367824,
+          "ranking_score": -2.1980904282936615,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_212542_600000_score_-2.0.zip",
+          "round_id": "playground6",
+          "mean_score": -2.0641187499999734,
+          "std_score": 0.545550939955132,
+          "ranking_score": -2.1186738439954866,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_213039_1200000_score_-2.1.zip",
+          "round_id": "playground6",
+          "mean_score": -2.1521687500000057,
+          "std_score": 0.4866287965029459,
+          "ranking_score": -2.2008316296503003,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_212950_1100000_score_-2.1.zip",
+          "round_id": "playground6",
+          "mean_score": -2.0171562500000224,
+          "std_score": 0.6454385952772064,
+          "ranking_score": -2.081700109527743,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_213128_1300000_score_-2.1.zip",
+          "round_id": "playground6",
+          "mean_score": -2.0655500000000337,
+          "std_score": 0.47339625711449235,
+          "ranking_score": -2.112889625711483,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_213218_1400000_score_-2.1.zip",
+          "round_id": "playground6",
+          "mean_score": -2.0494124999999945,
+          "std_score": 0.8354643610554338,
+          "ranking_score": -2.132958936105538,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_213357_1600000_score_-2.1.zip",
+          "round_id": "playground6",
+          "mean_score": -2.058600000000139,
+          "std_score": 0.6532121587777457,
+          "ranking_score": -2.123921215877914,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_213806_2100000_score_-2.2.zip",
+          "round_id": "playground6",
+          "mean_score": -2.1316000000000326,
+          "std_score": 0.3009636232171577,
+          "ranking_score": -2.161696362321748,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_214034_2400000_score_-2.2.zip",
+          "round_id": "playground6",
+          "mean_score": -2.223831249999996,
+          "std_score": 0.3710494803067716,
+          "ranking_score": -2.2609361980306732,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_213625_1900000_score_-2.2.zip",
+          "round_id": "playground6",
+          "mean_score": -2.2030562500000146,
+          "std_score": 0.143226770449672,
+          "ranking_score": -2.2173789270449817,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_213537_1800000_score_-2.3.zip",
+          "round_id": "playground6",
+          "mean_score": -2.3083062499999505,
+          "std_score": 0.08163287648637368,
+          "ranking_score": -2.316469537648588,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_212313_300000_score_-2.3.zip",
+          "round_id": "playground6",
+          "mean_score": -2.41316250000016,
+          "std_score": 0.23037412201411267,
+          "ranking_score": -2.4361999122015714,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_213308_1500000_score_-2.3.zip",
+          "round_id": "playground6",
+          "mean_score": -2.363343750000055,
+          "std_score": 0.3107817395672664,
+          "ranking_score": -2.3944219239567817,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_212812_900000_score_-2.4.zip",
+          "round_id": "playground6",
+          "mean_score": -2.3686062499999876,
+          "std_score": 0.06811247333225133,
+          "ranking_score": -2.3754174973332125,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_212632_700000_score_-2.4.zip",
+          "round_id": "playground6",
+          "mean_score": -2.3026937500000355,
+          "std_score": 0.38062761282973195,
+          "ranking_score": -2.3407565112830087,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_213448_1700000_score_-2.5.zip",
+          "round_id": "playground6",
+          "mean_score": -2.4255437500001227,
+          "std_score": 0.27068352073676016,
+          "ranking_score": -2.4526121020737985,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_214123_2500000_score_-2.5.zip",
+          "round_id": "playground6",
+          "mean_score": -2.4278437500000276,
+          "std_score": 0.3747317402468789,
+          "ranking_score": -2.4653169240247155,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_214211_2600000_score_-2.5.zip",
+          "round_id": "playground6",
+          "mean_score": -2.5711187500000237,
+          "std_score": 0.2561366638846602,
+          "ranking_score": -2.5967324163884897,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_214301_2700000_score_-2.5.zip",
+          "round_id": "playground6",
+          "mean_score": -2.443212500000008,
+          "std_score": 0.35922536689211537,
+          "ranking_score": -2.4791350366892195,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_214530_3000000_score_-2.7.zip",
+          "round_id": "playground6",
+          "mean_score": -2.7256875000000433,
+          "std_score": 0.2296982174370988,
+          "ranking_score": -2.748657321743753,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_214441_2900000_score_-2.7.zip",
+          "round_id": "playground6",
+          "mean_score": -2.709943749999974,
+          "std_score": 0.4262501704086794,
+          "ranking_score": -2.752568767040842,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_214350_2800000_score_-2.8.zip",
+          "round_id": "playground6",
+          "mean_score": -2.985331249999967,
+          "std_score": 0.3847458633122837,
+          "ranking_score": -3.0238058363311953,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_212903_1000000_score_-2.9.zip",
+          "round_id": "playground6",
+          "mean_score": -2.791556250000096,
+          "std_score": 0.470349628891591,
+          "ranking_score": -2.838591212889255,
+          "success_rate": 0.0
+        }
+      ],
+      "stage2": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_212136_100000_score_-0.6.zip",
+          "round_id": "playground6",
+          "mean_score": -0.5654125000000043,
+          "std_score": 0.16556968463082342,
+          "ranking_score": -0.5819694684630866,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_213854_2200000_score_-1.4.zip",
+          "round_id": "playground6",
+          "mean_score": -1.4955275000000001,
+          "std_score": 0.5297750983849225,
+          "ranking_score": -1.5485050098384923,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_213944_2300000_score_-1.5.zip",
+          "round_id": "playground6",
+          "mean_score": -1.5125199999999763,
+          "std_score": 0.6235802711760388,
+          "ranking_score": -1.5748780271175802,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_212722_800000_score_-1.7.zip",
+          "round_id": "playground6",
+          "mean_score": -1.5688075000000097,
+          "std_score": 0.9090696410719967,
+          "ranking_score": -1.6597144641072092,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_212402_400000_score_-1.7.zip",
+          "round_id": "playground6",
+          "mean_score": -1.6774200000000383,
+          "std_score": 0.39375333154139613,
+          "ranking_score": -1.7167953331541779,
+          "success_rate": 0.0
+        }
+      ],
+      "stage3": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_212136_100000_score_-0.6.zip",
+          "round_id": "playground6",
+          "mean_score": -0.5520091666666684,
+          "std_score": 0.15321756358516014,
+          "ranking_score": -0.5673309230251844,
+          "success_rate": 0.0,
+          "experiment": "E_R6_large_exploration"
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_213854_2200000_score_-1.4.zip",
+          "round_id": "playground6",
+          "mean_score": -1.5107458333333326,
+          "std_score": 0.5343088711357027,
+          "ranking_score": -1.5641767204469028,
+          "success_rate": 0.0,
+          "experiment": "E_R6_large_exploration"
+        }
+      ],
+      "best": {
+        "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\E_R6_large_exploration\\checkpoint_2026120024_20261210_212136_100000_score_-0.6.zip",
+        "round_id": "playground6",
+        "mean_score": -0.5520091666666684,
+        "std_score": 0.15321756358516014,
+        "ranking_score": -0.5673309230251844,
+        "success_rate": 0.0,
+        "experiment": "E_R6_large_exploration"
+      }
+    },
+    {
+      "experiment": "F_R6_small_exploration",
+      "settings": {
+        "name": "F_R6_small_exploration",
+        "round": "playground6",
+        "steps": 3000000,
+        "net": [
+          64,
+          64
+        ],
+        "batch": 256,
+        "entropy": 0.01,
+        "seed": 2,
+        "resume": null,
+        "overrides": {}
+      },
+      "elapsed_minutes": 24.409335069999983,
+      "stage1": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220856_2800000_score_116.3.zip",
+          "round_id": "playground6",
+          "mean_score": 116.0943930754572,
+          "std_score": 42.88358011927003,
+          "ranking_score": 111.8060350635302,
+          "success_rate": 80.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220941_2900000_score_108.0.zip",
+          "round_id": "playground6",
+          "mean_score": 100.16793833633847,
+          "std_score": 47.66865660549193,
+          "ranking_score": 95.40107267578927,
+          "success_rate": 75.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_221024_3000000_score_93.1.zip",
+          "round_id": "playground6",
+          "mean_score": 84.60443486605425,
+          "std_score": 52.278394732909796,
+          "ranking_score": 79.37659539276326,
+          "success_rate": 60.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220514_2300000_score_91.8.zip",
+          "round_id": "playground6",
+          "mean_score": 70.31669275772758,
+          "std_score": 74.85454412230901,
+          "ranking_score": 62.83123834549668,
+          "success_rate": 42.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220812_2700000_score_79.0.zip",
+          "round_id": "playground6",
+          "mean_score": 72.71672219241218,
+          "std_score": 46.00303238641069,
+          "ranking_score": 68.1164189537711,
+          "success_rate": 47.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220643_2500000_score_63.9.zip",
+          "round_id": "playground6",
+          "mean_score": 64.01869725692461,
+          "std_score": 40.5796928430452,
+          "ranking_score": 59.96072797262009,
+          "success_rate": 37.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220558_2400000_score_55.8.zip",
+          "round_id": "playground6",
+          "mean_score": 77.71634374669382,
+          "std_score": 54.10964129611952,
+          "ranking_score": 72.30537961708187,
+          "success_rate": 47.5
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220304_2000000_score_54.8.zip",
+          "round_id": "playground6",
+          "mean_score": 53.795545315020625,
+          "std_score": 54.31312945926622,
+          "ranking_score": 48.364232369094005,
+          "success_rate": 35.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220727_2600000_score_54.4.zip",
+          "round_id": "playground6",
+          "mean_score": 71.86526611945031,
+          "std_score": 48.09445302996851,
+          "ranking_score": 67.05582081645346,
+          "success_rate": 50.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220431_2200000_score_52.8.zip",
+          "round_id": "playground6",
+          "mean_score": 49.98215103533141,
+          "std_score": 57.45773013922517,
+          "ranking_score": 44.236378021408896,
+          "success_rate": 35.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220134_1800000_score_8.3.zip",
+          "round_id": "playground6",
+          "mean_score": 8.777130241258638,
+          "std_score": 24.545316813971294,
+          "ranking_score": 6.3225985598615075,
+          "success_rate": 5.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_215206_500000_score_-0.1.zip",
+          "round_id": "playground6",
+          "mean_score": -0.06487500000000115,
+          "std_score": 0.03568919654461353,
+          "ranking_score": -0.0684439196544625,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_214911_100000_score_-0.1.zip",
+          "round_id": "playground6",
+          "mean_score": -0.06093750000000071,
+          "std_score": 0.0501006720888058,
+          "ranking_score": -0.0659475672088813,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_215330_700000_score_-0.1.zip",
+          "round_id": "playground6",
+          "mean_score": -0.09819375000000073,
+          "std_score": 0.07563244772210861,
+          "ranking_score": -0.1057569947722116,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_215457_900000_score_-0.1.zip",
+          "round_id": "playground6",
+          "mean_score": -0.09284375000000107,
+          "std_score": 0.05378779739343873,
+          "ranking_score": -0.09822252973934495,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_215122_400000_score_-0.1.zip",
+          "round_id": "playground6",
+          "mean_score": -0.11134999999999877,
+          "std_score": 0.08887816098457273,
+          "ranking_score": -0.12023781609845605,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_215414_800000_score_-0.1.zip",
+          "round_id": "playground6",
+          "mean_score": -0.09181875000000167,
+          "std_score": 0.19108797047678863,
+          "ranking_score": -0.11092754704768054,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_215248_600000_score_-0.1.zip",
+          "round_id": "playground6",
+          "mean_score": -0.08246250000000159,
+          "std_score": 0.07415510665996115,
+          "ranking_score": -0.08987801066599771,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_214954_200000_score_-0.1.zip",
+          "round_id": "playground6",
+          "mean_score": -0.14151250000000148,
+          "std_score": 0.07526957698001177,
+          "ranking_score": -0.14903945769800267,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_215039_300000_score_-0.2.zip",
+          "round_id": "playground6",
+          "mean_score": -0.23223749999999407,
+          "std_score": 0.09179441959481621,
+          "ranking_score": -0.2414169419594757,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_215922_1500000_score_-0.3.zip",
+          "round_id": "playground6",
+          "mean_score": -1.2730838665760142,
+          "std_score": 3.2853224300063744,
+          "ranking_score": -1.6016161095766517,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_215542_1000000_score_-0.3.zip",
+          "round_id": "playground6",
+          "mean_score": -0.27805000000000296,
+          "std_score": 0.20466314702456925,
+          "ranking_score": -0.2985163147024599,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_215710_1200000_score_-0.4.zip",
+          "round_id": "playground6",
+          "mean_score": -0.4074687500000019,
+          "std_score": 0.08552194870872266,
+          "ranking_score": -0.41602094487087415,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_215625_1100000_score_-0.6.zip",
+          "round_id": "playground6",
+          "mean_score": -0.46331875000000067,
+          "std_score": 0.26056600044122685,
+          "ranking_score": -0.48937535004412336,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220006_1600000_score_-0.7.zip",
+          "round_id": "playground6",
+          "mean_score": -0.6246937499999906,
+          "std_score": 0.11905678119467948,
+          "ranking_score": -0.6365994281194586,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_215754_1300000_score_-0.7.zip",
+          "round_id": "playground6",
+          "mean_score": -0.7015250000000015,
+          "std_score": 0.16465866967761045,
+          "ranking_score": -0.7179908669677626,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220050_1700000_score_-0.9.zip",
+          "round_id": "playground6",
+          "mean_score": -0.8661249999999608,
+          "std_score": 0.2715899827865433,
+          "ranking_score": -0.8932839982786152,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_215838_1400000_score_-1.1.zip",
+          "round_id": "playground6",
+          "mean_score": -1.0316562499999973,
+          "std_score": 0.19926316367667485,
+          "ranking_score": -1.0515825663676648,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220219_1900000_score_-2.1.zip",
+          "round_id": "playground6",
+          "mean_score": -1.9042749999999704,
+          "std_score": 0.6799701091775925,
+          "ranking_score": -1.9722720109177296,
+          "success_rate": 0.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220349_2100000_score_-2.2.zip",
+          "round_id": "playground6",
+          "mean_score": -1.498364771524671,
+          "std_score": 3.837561931628124,
+          "ranking_score": -1.8821209646874835,
+          "success_rate": 0.0
+        }
+      ],
+      "stage2": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220856_2800000_score_116.3.zip",
+          "round_id": "playground6",
+          "mean_score": 117.64331730840449,
+          "std_score": 38.94239825863616,
+          "ranking_score": 113.74907748254087,
+          "success_rate": 84.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220941_2900000_score_108.0.zip",
+          "round_id": "playground6",
+          "mean_score": 110.63046655970787,
+          "std_score": 41.11904430836882,
+          "ranking_score": 106.51856212887098,
+          "success_rate": 85.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_221024_3000000_score_93.1.zip",
+          "round_id": "playground6",
+          "mean_score": 84.98366764652117,
+          "std_score": 54.25598149294669,
+          "ranking_score": 79.5580694972265,
+          "success_rate": 59.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220558_2400000_score_55.8.zip",
+          "round_id": "playground6",
+          "mean_score": 75.78730049104631,
+          "std_score": 56.937784900925934,
+          "ranking_score": 70.09352200095371,
+          "success_rate": 45.0
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220812_2700000_score_79.0.zip",
+          "round_id": "playground6",
+          "mean_score": 80.03295506546124,
+          "std_score": 45.55953536566427,
+          "ranking_score": 75.47700152889482,
+          "success_rate": 56.00000000000001
+        }
+      ],
+      "stage3": [
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220856_2800000_score_116.3.zip",
+          "round_id": "playground6",
+          "mean_score": 121.18109677252343,
+          "std_score": 36.48097437282027,
+          "ranking_score": 117.5329993352414,
+          "success_rate": 87.0,
+          "experiment": "F_R6_small_exploration"
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220941_2900000_score_108.0.zip",
+          "round_id": "playground6",
+          "mean_score": 110.3161931214039,
+          "std_score": 41.22562968005107,
+          "ranking_score": 106.19363015339879,
+          "success_rate": 83.66666666666667,
+          "experiment": "F_R6_small_exploration"
+        }
+      ],
+      "best": {
+        "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220856_2800000_score_116.3.zip",
+        "round_id": "playground6",
+        "mean_score": 121.18109677252343,
+        "std_score": 36.48097437282027,
+        "ranking_score": 117.5329993352414,
+        "success_rate": 87.0,
+        "experiment": "F_R6_small_exploration"
+      }
+    }
+  ],
+  "best_by_round": {
+    "rehearsal3": {
+      "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\B_rehearsal3_transfer_R4\\checkpoint_2026120024_20261210_202625_2600000_score_100.5.zip",
+      "round_id": "rehearsal3",
+      "mean_score": 113.12901947650136,
+      "std_score": 55.598081462079335,
+      "ranking_score": 107.56921133029343,
+      "success_rate": 74.0,
+      "experiment": "B_rehearsal3_transfer_R4"
+    },
+    "playground5": {
+      "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\D_R5_small_exploration\\checkpoint_2026120024_20261210_210643_1400000_score_153.9.zip",
+      "round_id": "playground5",
+      "mean_score": 145.99925962636487,
+      "std_score": 63.56844489596972,
+      "ranking_score": 139.6424151367679,
+      "success_rate": 84.0,
+      "experiment": "D_R5_small_exploration"
+    },
+    "playground6": {
+      "model_path": "./rocket\\checkpoints\\rocket_long_training\\20261210_194835\\F_R6_small_exploration\\checkpoint_2026120024_20261210_220856_2800000_score_116.3.zip",
+      "round_id": "playground6",
+      "mean_score": 121.18109677252343,
+      "std_score": 36.48097437282027,
+      "ranking_score": 117.5329993352414,
+      "success_rate": 87.0,
+      "experiment": "F_R6_small_exploration"
+    }
+  },
+  "errors": []
+}

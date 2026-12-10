@@ -1,0 +1,72 @@
+[
+  {
+    "mean_score": 51.523942737016085,
+    "std_score": 66.91437594763681,
+    "ranking_score": 44.8325051422524,
+    "success_rate": 32.5,
+    "experiment": "A_scratch",
+    "transfer_learning": false,
+    "domain_randomization": false,
+    "train_env_overrides": {
+      "reward": {
+        "shaping_w_speed": 40.0
+      }
+    },
+    "training_minutes": 9.824314691666707,
+    "model_path": "./rocket\\checkpoints\\r5_optimization\\20261207_032318\\A_scratch\\checkpoint_2026120024_20261207_033020_750000_score_59.1.zip"
+  },
+  {
+    "mean_score": -0.2161662500000005,
+    "std_score": 0.13475500055076595,
+    "ranking_score": -0.2296417500550771,
+    "success_rate": 0.0,
+    "experiment": "B_transfer_R4",
+    "transfer_learning": true,
+    "domain_randomization": false,
+    "train_env_overrides": {
+      "reward": {
+        "shaping_w_speed": 40.0
+      }
+    },
+    "training_minutes": 10.80242504166672,
+    "model_path": "./rocket\\checkpoints\\r5_optimization\\20261207_032318\\B_transfer_R4\\checkpoint_2026120024_20261207_034332_1600000_score_-0.2.zip"
+  },
+  {
+    "mean_score": 133.19558541100065,
+    "std_score": 60.42529404897221,
+    "ranking_score": 127.15305600610343,
+    "success_rate": 81.0,
+    "experiment": "C_randomization",
+    "transfer_learning": false,
+    "domain_randomization": true,
+    "train_env_overrides": {
+      "reward": {
+        "shaping_w_speed": 40.0
+      },
+      "wind": {
+        "max_speed": 12.0
+      }
+    },
+    "training_minutes": 10.84526324999994,
+    "model_path": "./rocket\\checkpoints\\r5_optimization\\20261207_032318\\C_randomization\\checkpoint_2026120024_20261207_035051_550000_score_133.4.zip"
+  },
+  {
+    "mean_score": 48.999003156815036,
+    "std_score": 48.50894892289113,
+    "ranking_score": 44.14810826452592,
+    "success_rate": 25.0,
+    "experiment": "D_transfer_randomization",
+    "transfer_learning": true,
+    "domain_randomization": true,
+    "train_env_overrides": {
+      "reward": {
+        "shaping_w_speed": 40.0
+      },
+      "wind": {
+        "max_speed": 12.0
+      }
+    },
+    "training_minutes": 10.950803560000107,
+    "model_path": "./rocket\\checkpoints\\r5_optimization\\20261207_032318\\D_transfer_randomization\\checkpoint_2026120024_20261207_040257_1300000_score_67.6.zip"
+  }
+]

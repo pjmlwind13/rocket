@@ -1,0 +1,18 @@
+{
+  "algo": "PPO",
+  "net_arch": [
+    256,
+    256
+  ],
+  "activation_fn": null,
+  "obs_norm": true,
+  "round_id": "playground6",
+  "preset": null,
+  "env_hash": "14de6b89ad20",
+  "task": "catch",
+  "init_y": 700.0,
+  "score": 5.9001268249362795,
+  "steps": 1050000,
+  "saved_at": "2026-12-07T18:15:27+09:00",
+  "helper_version": "2026-11-17.v1"
+}

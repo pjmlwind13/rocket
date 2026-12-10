@@ -1,0 +1,112 @@
+[
+  {
+    "mean_score": 131.59579043830357,
+    "std_score": 61.14206991500743,
+    "ranking_score": 125.48158344680283,
+    "success_rate": 81.0,
+    "experiment": "baseline",
+    "model_path": "./rocket\\checkpoints\\r5_optimization\\20261207_032318\\C_randomization\\checkpoint_2026120024_20261207_035051_550000_score_133.4.zip"
+  },
+  {
+    "mean_score": -0.030263333333333173,
+    "std_score": 0.03210883557873469,
+    "ranking_score": -0.033474216891206644,
+    "success_rate": 0.0,
+    "experiment": "A_low_lr",
+    "learning_rate": 0.0001,
+    "net_arch": [
+      64,
+      64
+    ],
+    "wind_max_speed": 12.0,
+    "attitude_reward": null,
+    "seed": 0,
+    "training_minutes": 9.178765441666656,
+    "model_path": "./rocket\\checkpoints\\r5_advanced_optimization\\20261208_060347\\A_low_lr\\checkpoint_2026120024_20261208_060743_400000_score_-0.0.zip"
+  },
+  {
+    "mean_score": 24.84218385719905,
+    "std_score": 30.156440533184295,
+    "ranking_score": 21.82653980388062,
+    "success_rate": 6.666666666666667,
+    "experiment": "B_large_net",
+    "learning_rate": 0.0003,
+    "net_arch": [
+      128,
+      128
+    ],
+    "wind_max_speed": 12.0,
+    "attitude_reward": null,
+    "seed": 0,
+    "training_minutes": 9.519492521666688,
+    "model_path": "./rocket\\checkpoints\\r5_advanced_optimization\\20261208_060347\\B_large_net\\checkpoint_2026120024_20261208_062236_950000_score_22.4.zip"
+  },
+  {
+    "mean_score": 67.91496324716833,
+    "std_score": 64.05285331297374,
+    "ranking_score": 61.50967791587095,
+    "success_rate": 39.666666666666664,
+    "experiment": "C_wind10",
+    "learning_rate": 0.0003,
+    "net_arch": [
+      64,
+      64
+    ],
+    "wind_max_speed": 10.0,
+    "attitude_reward": null,
+    "seed": 0,
+    "training_minutes": 9.355031250000017,
+    "model_path": "./rocket\\checkpoints\\r5_advanced_optimization\\20261208_060347\\C_wind10\\checkpoint_2026120024_20261208_063318_1000000_score_62.6.zip"
+  },
+  {
+    "mean_score": -1.1125366666666883,
+    "std_score": 0.7116933804822596,
+    "ranking_score": -1.1837060047149142,
+    "success_rate": 0.0,
+    "experiment": "D_wind16",
+    "learning_rate": 0.0003,
+    "net_arch": [
+      64,
+      64
+    ],
+    "wind_max_speed": 16.0,
+    "attitude_reward": null,
+    "seed": 0,
+    "training_minutes": 10.356951473333357,
+    "model_path": "./rocket\\checkpoints\\r5_advanced_optimization\\20261208_060347\\D_wind16\\checkpoint_2026120024_20261208_063454_50000_score_-1.3.zip"
+  },
+  {
+    "mean_score": -0.29686499999998944,
+    "std_score": 0.06648269279794825,
+    "ranking_score": -0.3035132692797843,
+    "success_rate": 0.0,
+    "experiment": "E_attitude",
+    "learning_rate": 0.0003,
+    "net_arch": [
+      64,
+      64
+    ],
+    "wind_max_speed": 12.0,
+    "attitude_reward": 20.0,
+    "seed": 0,
+    "training_minutes": 10.395148501666638,
+    "model_path": "./rocket\\checkpoints\\r5_advanced_optimization\\20261208_060347\\E_attitude\\checkpoint_2026120024_20261208_064628_50000_score_-0.3.zip"
+  },
+  {
+    "mean_score": -0.23689500000000482,
+    "std_score": 0.16160998904255464,
+    "ranking_score": -0.2530559989042603,
+    "success_rate": 0.0,
+    "experiment": "F_seed2",
+    "learning_rate": 0.0003,
+    "net_arch": [
+      64,
+      64
+    ],
+    "wind_max_speed": 12.0,
+    "attitude_reward": null,
+    "seed": 2,
+    "training_minutes": 9.68701315666658,
+    "model_path": "./rocket\\checkpoints\\r5_advanced_optimization\\20261208_060347\\F_seed2\\checkpoint_2026120024_20261208_065736_50000_score_-0.2.zip"
+  }
+]

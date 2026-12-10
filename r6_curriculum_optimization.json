@@ -1,0 +1,872 @@
+{
+  "baseline": {
+    "model_path": "C:\\RocketProject\\rocket\\checkpoints\\r6_advanced_optimization\\20261207_161111\\E_seed2\\checkpoint_2026120024_20261207_172634_700000_score_99.1.zip",
+    "mean_score": 102.05980233132753,
+    "std_score": 59.221496516653445,
+    "ranking_score": 96.13765267966218,
+    "success_rate": 69.33333333333334
+  },
+  "stages": [
+    {
+      "stage": "stage1_easy",
+      "wind_max_speed": 2.5,
+      "training_steps": 500000,
+      "elapsed_minutes": 5.627998178333413,
+      "selected": {
+        "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145922_150000_score_0.1.zip",
+        "stage_evaluation": {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145922_150000_score_0.1.zip",
+          "mean_score": 3.166810237904863,
+          "std_score": 8.541601412633707,
+          "ranking_score": 2.3126500966414922,
+          "success_rate": 0.0
+        },
+        "official_evaluation": {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145922_150000_score_0.1.zip",
+          "mean_score": 0.360719439568975,
+          "std_score": 4.62205405017528,
+          "ranking_score": -0.10148596544855304,
+          "success_rate": 0.0
+        }
+      },
+      "checkpoints": [
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145825_50000_score_1.1.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145825_50000_score_1.1.zip",
+            "mean_score": -0.5199416666666647,
+            "std_score": 0.5864343515522773,
+            "ranking_score": -0.5785851018218925,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145825_50000_score_1.1.zip",
+            "mean_score": -0.7580874999999923,
+            "std_score": 0.8166885524597042,
+            "ranking_score": -0.8397563552459627,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145922_150000_score_0.1.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145922_150000_score_0.1.zip",
+            "mean_score": 3.166810237904863,
+            "std_score": 8.541601412633707,
+            "ranking_score": 2.3126500966414922,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145922_150000_score_0.1.zip",
+            "mean_score": 0.360719439568975,
+            "std_score": 4.62205405017528,
+            "ranking_score": -0.10148596544855304,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150018_250000_score_-0.2.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150018_250000_score_-0.2.zip",
+            "mean_score": -0.17319166666666394,
+            "std_score": 0.11840244196758908,
+            "ranking_score": -0.18503191086342285,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150018_250000_score_-0.2.zip",
+            "mean_score": -0.21630249999999937,
+            "std_score": 0.15486789247209948,
+            "ranking_score": -0.23178928924720932,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145853_100000_score_-0.3.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145853_100000_score_-0.3.zip",
+            "mean_score": -0.2943916666666634,
+            "std_score": 0.065990282849488,
+            "ranking_score": -0.3009906949516122,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145853_100000_score_-0.3.zip",
+            "mean_score": -0.2837599999999948,
+            "std_score": 0.07178973568693593,
+            "ranking_score": -0.29093897356868836,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150046_300000_score_-0.3.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150046_300000_score_-0.3.zip",
+            "mean_score": -0.294383333333335,
+            "std_score": 0.16251685468146412,
+            "ranking_score": -0.3106350188014814,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150046_300000_score_-0.3.zip",
+            "mean_score": -0.3089200000000013,
+            "std_score": 0.19499389375054682,
+            "ranking_score": -0.328419389375056,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145950_200000_score_-0.5.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145950_200000_score_-0.5.zip",
+            "mean_score": -0.4187833333333208,
+            "std_score": 0.22834123982660673,
+            "ranking_score": -0.44161745731598145,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145950_200000_score_-0.5.zip",
+            "mean_score": -0.5071450691891645,
+            "std_score": 1.513433445565116,
+            "ranking_score": -0.6584884137456761,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150114_350000_score_-0.5.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150114_350000_score_-0.5.zip",
+            "mean_score": -0.5419500000000039,
+            "std_score": 0.23521932052873515,
+            "ranking_score": -0.5654719320528775,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150114_350000_score_-0.5.zip",
+            "mean_score": -0.4654650000000047,
+            "std_score": 0.1936888581591628,
+            "ranking_score": -0.48483388581592096,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150143_400000_score_-0.5.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150143_400000_score_-0.5.zip",
+            "mean_score": -0.4008791666666607,
+            "std_score": 0.08683529058494573,
+            "ranking_score": -0.40956269572515525,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150143_400000_score_-0.5.zip",
+            "mean_score": -0.4274999999999965,
+            "std_score": 0.10711084212160568,
+            "ranking_score": -0.43821108421215704,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150240_500000_score_-0.5.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150240_500000_score_-0.5.zip",
+            "mean_score": 0.08987151593360396,
+            "std_score": 4.378733037031356,
+            "ranking_score": -0.3480017877695317,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150240_500000_score_-0.5.zip",
+            "mean_score": -0.30742583707960003,
+            "std_score": 2.5456125970416332,
+            "ranking_score": -0.5619870967837634,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150211_450000_score_-0.7.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150211_450000_score_-0.7.zip",
+            "mean_score": 4.169128630671058,
+            "std_score": 22.355828651497085,
+            "ranking_score": 1.9335457655213495,
+            "success_rate": 1.6666666666666667
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150211_450000_score_-0.7.zip",
+            "mean_score": -0.11812563405957087,
+            "std_score": 2.946167175224225,
+            "ranking_score": -0.4127423515819934,
+            "success_rate": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "stage": "stage2_medium",
+      "wind_max_speed": 3.5,
+      "training_steps": 500000,
+      "elapsed_minutes": 5.714782194999861,
+      "selected": {
+        "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150403_200000_score_-0.1.zip",
+        "stage_evaluation": {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150403_200000_score_-0.1.zip",
+          "mean_score": -0.07803333333333495,
+          "std_score": 0.09421620157323879,
+          "ranking_score": -0.08745495349065883,
+          "success_rate": 0.0
+        },
+        "official_evaluation": {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150403_200000_score_-0.1.zip",
+          "mean_score": -0.09227000000000071,
+          "std_score": 0.10026045880605189,
+          "ranking_score": -0.1022960458806059,
+          "success_rate": 0.0
+        }
+      },
+      "checkpoints": [
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150431_250000_score_-0.1.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150431_250000_score_-0.1.zip",
+            "mean_score": -0.079229166666667,
+            "std_score": 0.10163491947967059,
+            "ranking_score": -0.08939265861463407,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150431_250000_score_-0.1.zip",
+            "mean_score": -0.09620999999999845,
+            "std_score": 0.10385596829262941,
+            "ranking_score": -0.1065955968292614,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150403_200000_score_-0.1.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150403_200000_score_-0.1.zip",
+            "mean_score": -0.07803333333333495,
+            "std_score": 0.09421620157323879,
+            "ranking_score": -0.08745495349065883,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150403_200000_score_-0.1.zip",
+            "mean_score": -0.09227000000000071,
+            "std_score": 0.10026045880605189,
+            "ranking_score": -0.1022960458806059,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150500_300000_score_-0.1.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150500_300000_score_-0.1.zip",
+            "mean_score": -0.09535416666666577,
+            "std_score": 0.08463262880023595,
+            "ranking_score": -0.10381742954668936,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150500_300000_score_-0.1.zip",
+            "mean_score": -0.11676249999999853,
+            "std_score": 0.0953384390933142,
+            "ranking_score": -0.12629634390932995,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150528_350000_score_-0.2.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150528_350000_score_-0.2.zip",
+            "mean_score": -0.20030000000000484,
+            "std_score": 0.178270866006395,
+            "ranking_score": -0.21812708660064434,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150528_350000_score_-0.2.zip",
+            "mean_score": -0.22323750000000286,
+            "std_score": 0.15750462840421858,
+            "ranking_score": -0.23898796284042473,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150557_400000_score_-0.3.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150557_400000_score_-0.3.zip",
+            "mean_score": -0.49359583333334206,
+            "std_score": 0.4762260407176931,
+            "ranking_score": -0.5412184374051113,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150557_400000_score_-0.3.zip",
+            "mean_score": -0.3633625000000031,
+            "std_score": 0.3621953398633817,
+            "ranking_score": -0.39958203398634123,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150625_450000_score_-0.3.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150625_450000_score_-0.3.zip",
+            "mean_score": -0.5010666666666734,
+            "std_score": 0.4810620864007384,
+            "ranking_score": -0.5491728753067473,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150625_450000_score_-0.3.zip",
+            "mean_score": -0.39110500000000453,
+            "std_score": 0.38190385599651006,
+            "ranking_score": -0.4292953855996555,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150653_500000_score_-0.5.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150653_500000_score_-0.5.zip",
+            "mean_score": -0.21274501678511082,
+            "std_score": 1.9478990589664482,
+            "ranking_score": -0.4075349226817556,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150653_500000_score_-0.5.zip",
+            "mean_score": -0.48795750000000343,
+            "std_score": 0.37469605191241834,
+            "ranking_score": -0.5254271051912452,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150722_550000_score_-0.6.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150722_550000_score_-0.6.zip",
+            "mean_score": -0.8134333333333212,
+            "std_score": 0.6424800092004501,
+            "ranking_score": -0.8776813342533663,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150722_550000_score_-0.6.zip",
+            "mean_score": -0.6672524999999937,
+            "std_score": 0.5453987640880272,
+            "ranking_score": -0.7217923764087965,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150819_650000_score_-0.9.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150819_650000_score_-0.9.zip",
+            "mean_score": -0.8607143346352796,
+            "std_score": 0.4965969790823973,
+            "ranking_score": -0.9103740325435193,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150819_650000_score_-0.9.zip",
+            "mean_score": -0.7771089821089141,
+            "std_score": 0.9167100564668076,
+            "ranking_score": -0.8687799877555948,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150750_600000_score_-1.3.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150750_600000_score_-1.3.zip",
+            "mean_score": -1.5427124999999857,
+            "std_score": 0.8464699822707253,
+            "ranking_score": -1.6273594982270583,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150750_600000_score_-1.3.zip",
+            "mean_score": -1.2506542304326373,
+            "std_score": 2.2252048723920224,
+            "ranking_score": -1.4731747176718395,
+            "success_rate": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "stage": "stage3_full",
+      "wind_max_speed": 5.0,
+      "training_steps": 1000000,
+      "elapsed_minutes": 11.178055565000006,
+      "selected": {
+        "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151722_1050000_score_18.3.zip",
+        "stage_evaluation": {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151722_1050000_score_18.3.zip",
+          "mean_score": 12.524822195077842,
+          "std_score": 25.89896167498076,
+          "ranking_score": 9.934926027579767,
+          "success_rate": 3.3333333333333335
+        },
+        "official_evaluation": {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151722_1050000_score_18.3.zip",
+          "mean_score": 23.554032183112607,
+          "std_score": 47.53050169731556,
+          "ranking_score": 18.800982013381052,
+          "success_rate": 12.0
+        }
+      },
+      "checkpoints": [
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151556_900000_score_20.2.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151556_900000_score_20.2.zip",
+            "mean_score": 17.153801197466247,
+            "std_score": 37.26233771536559,
+            "ranking_score": 13.427567425929688,
+            "success_rate": 10.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151556_900000_score_20.2.zip",
+            "mean_score": 20.250805724942964,
+            "std_score": 45.091620022543545,
+            "ranking_score": 15.74164372268861,
+            "success_rate": 14.000000000000002
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151722_1050000_score_18.3.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151722_1050000_score_18.3.zip",
+            "mean_score": 12.524822195077842,
+            "std_score": 25.89896167498076,
+            "ranking_score": 9.934926027579767,
+            "success_rate": 3.3333333333333335
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151722_1050000_score_18.3.zip",
+            "mean_score": 23.554032183112607,
+            "std_score": 47.53050169731556,
+            "ranking_score": 18.800982013381052,
+            "success_rate": 12.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151459_800000_score_15.7.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151459_800000_score_15.7.zip",
+            "mean_score": 8.589921099099795,
+            "std_score": 21.79540085890666,
+            "ranking_score": 6.410381013209129,
+            "success_rate": 3.3333333333333335
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151459_800000_score_15.7.zip",
+            "mean_score": 13.796306521918906,
+            "std_score": 32.450529155723714,
+            "ranking_score": 10.551253606346535,
+            "success_rate": 7.000000000000001
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151624_950000_score_14.9.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151624_950000_score_14.9.zip",
+            "mean_score": 16.514106162716413,
+            "std_score": 42.88505084687903,
+            "ranking_score": 12.22560107802851,
+            "success_rate": 11.666666666666666
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151624_950000_score_14.9.zip",
+            "mean_score": 9.525260880543872,
+            "std_score": 30.02741094307935,
+            "ranking_score": 6.522519786235937,
+            "success_rate": 5.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151846_1200000_score_13.3.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151846_1200000_score_13.3.zip",
+            "mean_score": 26.730315924877388,
+            "std_score": 50.72169282896876,
+            "ranking_score": 21.65814664198051,
+            "success_rate": 15.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151846_1200000_score_13.3.zip",
+            "mean_score": 22.650506451328678,
+            "std_score": 47.81017406025121,
+            "ranking_score": 17.869489045303556,
+            "success_rate": 15.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151430_750000_score_9.8.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151430_750000_score_9.8.zip",
+            "mean_score": 8.922393265242583,
+            "std_score": 29.871667383966415,
+            "ranking_score": 5.935226526845941,
+            "success_rate": 3.3333333333333335
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151430_750000_score_9.8.zip",
+            "mean_score": 12.8233034708431,
+            "std_score": 34.30377783217343,
+            "ranking_score": 9.392925687625757,
+            "success_rate": 6.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151653_1000000_score_7.7.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151653_1000000_score_7.7.zip",
+            "mean_score": 23.25229525805333,
+            "std_score": 48.67796710638217,
+            "ranking_score": 18.384498547415113,
+            "success_rate": 16.666666666666664
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151653_1000000_score_7.7.zip",
+            "mean_score": 17.834641654412017,
+            "std_score": 41.69819302404524,
+            "ranking_score": 13.664822352007494,
+            "success_rate": 11.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151750_1100000_score_2.7.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151750_1100000_score_2.7.zip",
+            "mean_score": 12.398440876173371,
+            "std_score": 28.301911224186906,
+            "ranking_score": 9.56824975375468,
+            "success_rate": 5.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151750_1100000_score_2.7.zip",
+            "mean_score": 13.637714738232232,
+            "std_score": 32.44308283619937,
+            "ranking_score": 10.393406454612293,
+            "success_rate": 6.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151402_700000_score_1.7.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151402_700000_score_1.7.zip",
+            "mean_score": 7.292927488727047,
+            "std_score": 24.943996211162197,
+            "ranking_score": 4.798527867610828,
+            "success_rate": 1.6666666666666667
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151402_700000_score_1.7.zip",
+            "mean_score": 5.238131888931383,
+            "std_score": 20.85859520173091,
+            "ranking_score": 3.152272368758292,
+            "success_rate": 3.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151332_650000_score_1.5.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151332_650000_score_1.5.zip",
+            "mean_score": 0.823435161203859,
+            "std_score": 4.497461778815707,
+            "ranking_score": 0.37368898332228817,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151332_650000_score_1.5.zip",
+            "mean_score": 0.836009728177502,
+            "std_score": 5.3969366607073,
+            "ranking_score": 0.29631606210677197,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151139_450000_score_0.7.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151139_450000_score_0.7.zip",
+            "mean_score": -0.08133399295052328,
+            "std_score": 1.2116823467560822,
+            "ranking_score": -0.20250222762613151,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151139_450000_score_0.7.zip",
+            "mean_score": 0.06596199995907893,
+            "std_score": 2.9866559462929834,
+            "ranking_score": -0.23270359467021945,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151527_850000_score_0.7.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151527_850000_score_0.7.zip",
+            "mean_score": -0.3156791666666708,
+            "std_score": 0.05586057963930214,
+            "ranking_score": -0.321265224630601,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151527_850000_score_0.7.zip",
+            "mean_score": 0.12949320459331423,
+            "std_score": 3.111785624742417,
+            "ranking_score": -0.18168535788092752,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151818_1150000_score_0.7.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151818_1150000_score_0.7.zip",
+            "mean_score": 13.557939888807173,
+            "std_score": 37.481248768082565,
+            "ranking_score": 9.809815011998916,
+            "success_rate": 8.333333333333332
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151818_1150000_score_0.7.zip",
+            "mean_score": 12.118593008945984,
+            "std_score": 33.44823858121036,
+            "ranking_score": 8.773769150824947,
+            "success_rate": 6.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151235_550000_score_0.2.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151235_550000_score_0.2.zip",
+            "mean_score": 0.4940638145377728,
+            "std_score": 2.304708651793332,
+            "ranking_score": 0.2635929493584396,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151235_550000_score_0.2.zip",
+            "mean_score": 0.05326119534581175,
+            "std_score": 2.1212962634458594,
+            "ranking_score": -0.1588684309987742,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151110_400000_score_-0.1.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151110_400000_score_-0.1.zip",
+            "mean_score": -0.31486666666667273,
+            "std_score": 0.15875315263711565,
+            "ranking_score": -0.3307419819303843,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151110_400000_score_-0.1.zip",
+            "mean_score": -0.30801143644118467,
+            "std_score": 0.16160070296876292,
+            "ranking_score": -0.32417150673806094,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_150945_250000_score_-0.2.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_150945_250000_score_-0.2.zip",
+            "mean_score": -0.26013750000000474,
+            "std_score": 0.0929453628146686,
+            "ranking_score": -0.2694320362814716,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_150945_250000_score_-0.2.zip",
+            "mean_score": -0.250467500000003,
+            "std_score": 0.08709541933276467,
+            "ranking_score": -0.25917704193327945,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151207_500000_score_-0.2.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151207_500000_score_-0.2.zip",
+            "mean_score": -0.22229583333333863,
+            "std_score": 0.1432003731057978,
+            "ranking_score": -0.23661587064391842,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151207_500000_score_-0.2.zip",
+            "mean_score": -0.22949500000000375,
+            "std_score": 0.14307906022545924,
+            "ranking_score": -0.24380290602254967,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151013_300000_score_-0.3.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151013_300000_score_-0.3.zip",
+            "mean_score": -0.27725000000000394,
+            "std_score": 0.11739788115635096,
+            "ranking_score": -0.288989788115639,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151013_300000_score_-0.3.zip",
+            "mean_score": -0.28516000000000263,
+            "std_score": 0.12953281688437288,
+            "ranking_score": -0.2981132816884399,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151042_350000_score_-0.3.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151042_350000_score_-0.3.zip",
+            "mean_score": -0.35295416666666796,
+            "std_score": 0.19938122765438704,
+            "ranking_score": -0.37289228943210667,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151042_350000_score_-0.3.zip",
+            "mean_score": -0.38613999999999987,
+            "std_score": 0.2161427807029378,
+            "ranking_score": -0.40775427807029363,
+            "success_rate": 0.0
+          }
+        },
+        {
+          "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151304_600000_score_-0.5.zip",
+          "stage_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151304_600000_score_-0.5.zip",
+            "mean_score": -0.0327287693332395,
+            "std_score": 3.121047881209762,
+            "ranking_score": -0.3448335574542157,
+            "success_rate": 0.0
+          },
+          "official_evaluation": {
+            "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151304_600000_score_-0.5.zip",
+            "mean_score": 0.3673812433301678,
+            "std_score": 4.007922719283174,
+            "ranking_score": -0.03341102859814965,
+            "success_rate": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "final_comparison": [
+    {
+      "model_path": "C:\\RocketProject\\rocket\\checkpoints\\r6_advanced_optimization\\20261207_161111\\E_seed2\\checkpoint_2026120024_20261207_172634_700000_score_99.1.zip",
+      "mean_score": 102.05980233132753,
+      "std_score": 59.221496516653445,
+      "ranking_score": 96.13765267966218,
+      "success_rate": 69.33333333333334,
+      "is_baseline": true
+    },
+    {
+      "model_path": "C:\\RocketProject\\rocket\\checkpoints\\r6_advanced_optimization\\20261207_161111\\C_large_net\\checkpoint_2026120024_20261207_165750_950000_score_94.7.zip",
+      "mean_score": 95.57146675227946,
+      "std_score": 52.85868892231537,
+      "ranking_score": 90.28559786004793,
+      "success_rate": 65.33333333333333,
+      "is_baseline": false
+    },
+    {
+      "model_path": "C:\\RocketProject\\rocket\\checkpoints\\r6_advanced_optimization\\20261207_161111\\C_large_net\\checkpoint_2026120024_20261207_165506_750000_score_99.3.zip",
+      "mean_score": 92.19914088690292,
+      "std_score": 67.55014481996918,
+      "ranking_score": 85.444126404906,
+      "success_rate": 58.666666666666664,
+      "is_baseline": false
+    },
+    {
+      "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151846_1200000_score_13.3.zip",
+      "mean_score": 22.37522710454937,
+      "std_score": 45.056588549846246,
+      "ranking_score": 17.869568249564747,
+      "success_rate": 13.0,
+      "is_baseline": false
+    },
+    {
+      "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151722_1050000_score_18.3.zip",
+      "mean_score": 16.96641292863161,
+      "std_score": 35.677449236460866,
+      "ranking_score": 13.398668004985522,
+      "success_rate": 8.0,
+      "is_baseline": false
+    },
+    {
+      "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage3_full\\checkpoint_2026120024_20261210_151556_900000_score_20.2.zip",
+      "mean_score": 17.05403620448513,
+      "std_score": 38.91067265328169,
+      "ranking_score": 13.162968939156961,
+      "success_rate": 10.0,
+      "is_baseline": false
+    },
+    {
+      "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145922_150000_score_0.1.zip",
+      "mean_score": 1.848482179451465,
+      "std_score": 7.361117909633174,
+      "ranking_score": 1.1123703884881475,
+      "success_rate": 0.0,
+      "is_baseline": false
+    },
+    {
+      "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150403_200000_score_-0.1.zip",
+      "mean_score": -0.08806000000000147,
+      "std_score": 0.09832306519835605,
+      "ranking_score": -0.09789230651983707,
+      "success_rate": 0.0,
+      "is_baseline": false
+    },
+    {
+      "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150431_250000_score_-0.1.zip",
+      "mean_score": -0.09945749999999923,
+      "std_score": 0.1127635637905701,
+      "ranking_score": -0.11073385637905624,
+      "success_rate": 0.0,
+      "is_baseline": false
+    },
+    {
+      "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage2_medium\\checkpoint_2026120024_20261210_150500_300000_score_-0.1.zip",
+      "mean_score": -0.12364833333333183,
+      "std_score": 0.09330774841291907,
+      "ranking_score": -0.13297910817462374,
+      "success_rate": 0.0,
+      "is_baseline": false
+    },
+    {
+      "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_150018_250000_score_-0.2.zip",
+      "mean_score": -0.20718333333333325,
+      "std_score": 0.15484129688885365,
+      "ranking_score": -0.22266746302221863,
+      "success_rate": 0.0,
+      "is_baseline": false
+    },
+    {
+      "model_path": "./rocket\\checkpoints\\r6_curriculum_optimization\\20261210_145729\\stage1_easy\\checkpoint_2026120024_20261210_145853_100000_score_-0.3.zip",
+      "mean_score": -0.2894608333333285,
+      "std_score": 0.07756488632733408,
+      "ranking_score": -0.29721732196606193,
+      "success_rate": 0.0,
+      "is_baseline": false
+    }
+  ],
+  "best": {
+    "model_path": "C:\\RocketProject\\rocket\\checkpoints\\r6_advanced_optimization\\20261207_161111\\E_seed2\\checkpoint_2026120024_20261207_172634_700000_score_99.1.zip",
+    "mean_score": 102.05980233132753,
+    "std_score": 59.221496516653445,
+    "ranking_score": 96.13765267966218,
+    "success_rate": 69.33333333333334,
+    "is_baseline": true
+  }
+}

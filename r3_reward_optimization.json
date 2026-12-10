@@ -1,0 +1,52 @@
+[
+  {
+    "mean_score": 116.87587311928237,
+    "std_score": 15.77793954006966,
+    "ranking_score": 115.29807916527541,
+    "success_rate": 98.33333333333333,
+    "experiment": "baseline_A_scratch",
+    "model_path": "./rocket\\checkpoints\\r3_optimization\\20261205_052407\\A_scratch\\checkpoint_2026120024_20261205_053349_950000_score_117.7.zip"
+  },
+  {
+    "mean_score": 114.66652822335605,
+    "std_score": 10.427575312751536,
+    "ranking_score": 113.6237706920809,
+    "success_rate": 99.66666666666667,
+    "experiment": "baseline_B_transfer_R1",
+    "model_path": "./rocket\\checkpoints\\r3_optimization\\20261205_052407\\B_transfer_R1\\checkpoint_2026120024_20261205_053919_1300000_score_116.2.zip"
+  },
+  {
+    "mean_score": 116.42326469297177,
+    "std_score": 28.686732058192053,
+    "ranking_score": 113.55459148715256,
+    "success_rate": 96.0,
+    "experiment": "A_continue",
+    "reward_overrides": {},
+    "training_minutes": 10.02100239333328,
+    "model_path": "./rocket\\checkpoints\\r3_reward_optimization\\20261205_200300\\A_continue\\checkpoint_2026120024_20261205_201314_1950000_score_121.6.zip"
+  },
+  {
+    "mean_score": 127.38089980543656,
+    "std_score": 13.236440240676135,
+    "ranking_score": 126.05725578136894,
+    "success_rate": 100.0,
+    "experiment": "B_soft_landing",
+    "reward_overrides": {
+      "shaping_w_speed": 40.0
+    },
+    "training_minutes": 9.989125311666673,
+    "model_path": "./rocket\\checkpoints\\r3_reward_optimization\\20261205_200300\\B_soft_landing\\checkpoint_2026120024_20261205_202331_1950000_score_122.8.zip"
+  },
+  {
+    "mean_score": 116.92493225248408,
+    "std_score": 16.162674531335508,
+    "ranking_score": 115.30866479935054,
+    "success_rate": 99.66666666666667,
+    "experiment": "C_precision",
+    "reward_overrides": {
+      "shaping_w_dist": 40.0
+    },
+    "training_minutes": 9.891660863333406,
+    "model_path": "./rocket\\checkpoints\\r3_reward_optimization\\20261205_200300\\C_precision\\checkpoint_2026120024_20261205_203212_1800000_score_116.5.zip"
+  }
+]

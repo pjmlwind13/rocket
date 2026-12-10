@@ -1,0 +1,47 @@
+[
+  {
+    "mean_score": 94.56598488142004,
+    "success_rate": 83.5,
+    "experiment": "baseline",
+    "model_path": "./rocket\\checkpoints\\gamma_sweep\\gamma_0.995\\checkpoint_2026120024_20261204_225816_600000_score_106.9.zip"
+  },
+  {
+    "mean_score": 105.76565633450727,
+    "success_rate": 95.5,
+    "experiment": "A_low_lr",
+    "learning_rate": 0.0003,
+    "net_arch": [
+      64,
+      64
+    ],
+    "ent_coef": 0.0,
+    "training_minutes": 10.34487562833333,
+    "model_path": "./rocket\\checkpoints\\r1_optimization\\20261205_042528\\A_low_lr\\checkpoint_2026120024_20261205_043421_850000_score_96.8.zip"
+  },
+  {
+    "mean_score": 91.07631121922415,
+    "success_rate": 74.5,
+    "experiment": "B_entropy",
+    "learning_rate": 0.001,
+    "net_arch": [
+      64,
+      64
+    ],
+    "ent_coef": 0.01,
+    "training_minutes": 9.671750850000004,
+    "model_path": "./rocket\\checkpoints\\r1_optimization\\20261205_042528\\B_entropy\\checkpoint_2026120024_20261205_044020_450000_score_88.8.zip"
+  },
+  {
+    "mean_score": 86.39140862605768,
+    "success_rate": 79.0,
+    "experiment": "C_large_net",
+    "learning_rate": 0.001,
+    "net_arch": [
+      128,
+      128
+    ],
+    "ent_coef": 0.0,
+    "training_minutes": 9.857348800000015,
+    "model_path": "./rocket\\checkpoints\\r1_optimization\\20261205_042528\\C_large_net\\checkpoint_2026120024_20261205_045414_850000_score_84.3.zip"
+  }
+]

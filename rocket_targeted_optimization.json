@@ -1,0 +1,329 @@
+[
+  {
+    "mean_score": 132.09219197169853,
+    "std_score": 59.13099834094226,
+    "ranking_score": 126.1790921376043,
+    "success_rate": 81.66666666666667,
+    "wind_groups": {
+      "below_-4": {
+        "total": 76,
+        "success": 62,
+        "success_rate": 81.57894736842105
+      },
+      "0_to_2": {
+        "total": 50,
+        "success": 43,
+        "success_rate": 86.0
+      },
+      "2_to_4": {
+        "total": 34,
+        "success": 32,
+        "success_rate": 94.11764705882352
+      },
+      "above_4": {
+        "total": 75,
+        "success": 56,
+        "success_rate": 74.66666666666667
+      },
+      "-4_to_-2": {
+        "total": 42,
+        "success": 33,
+        "success_rate": 78.57142857142857
+      },
+      "-2_to_0": {
+        "total": 23,
+        "success": 19,
+        "success_rate": 82.6086956521739
+      }
+    },
+    "experiment": "R5_baseline",
+    "round_id": "playground5",
+    "model_path": "./rocket\\checkpoints\\r5_optimization\\20261207_032318\\C_randomization\\checkpoint_2026120024_20261207_035051_550000_score_133.4.zip"
+  },
+  {
+    "mean_score": 96.04916869031278,
+    "std_score": 57.64150598435459,
+    "ranking_score": 90.28501809187732,
+    "success_rate": 67.66666666666666,
+    "wind_groups": {
+      "-4_to_-2": {
+        "total": 63,
+        "success": 57,
+        "success_rate": 90.47619047619048
+      },
+      "0_to_2": {
+        "total": 73,
+        "success": 69,
+        "success_rate": 94.52054794520548
+      },
+      "below_-4": {
+        "total": 32,
+        "success": 20,
+        "success_rate": 62.5
+      },
+      "2_to_4": {
+        "total": 55,
+        "success": 14,
+        "success_rate": 25.454545454545453
+      },
+      "above_4": {
+        "total": 31,
+        "success": 0,
+        "success_rate": 0.0
+      },
+      "-2_to_0": {
+        "total": 46,
+        "success": 43,
+        "success_rate": 93.47826086956522
+      }
+    },
+    "experiment": "R6_baseline",
+    "round_id": "playground6",
+    "model_path": "./rocket\\checkpoints\\r6_advanced_optimization\\20261207_161111\\E_seed2\\checkpoint_2026120024_20261207_172634_700000_score_99.1.zip"
+  },
+  {
+    "mean_score": 92.28190601555072,
+    "std_score": 56.16515191105821,
+    "ranking_score": 86.6653908244449,
+    "success_rate": 62.0,
+    "wind_groups": {
+      "-4_to_-2": {
+        "total": 63,
+        "success": 47,
+        "success_rate": 74.60317460317461
+      },
+      "0_to_2": {
+        "total": 73,
+        "success": 45,
+        "success_rate": 61.64383561643836
+      },
+      "below_-4": {
+        "total": 32,
+        "success": 18,
+        "success_rate": 56.25
+      },
+      "2_to_4": {
+        "total": 55,
+        "success": 30,
+        "success_rate": 54.54545454545454
+      },
+      "above_4": {
+        "total": 31,
+        "success": 5,
+        "success_rate": 16.129032258064516
+      },
+      "-2_to_0": {
+        "total": 46,
+        "success": 41,
+        "success_rate": 89.13043478260869
+      }
+    },
+    "experiment": "R6_large_baseline",
+    "round_id": "playground6",
+    "model_path": "./rocket\\checkpoints\\r6_advanced_optimization\\20261207_161111\\C_large_net\\checkpoint_2026120024_20261207_165750_950000_score_94.7.zip"
+  },
+  {
+    "mean_score": 49.28668653434949,
+    "std_score": 58.07132537185421,
+    "ranking_score": 43.479553997164075,
+    "success_rate": 30.666666666666664,
+    "wind_groups": {
+      "-4_to_-2": {
+        "total": 63,
+        "success": 35,
+        "success_rate": 55.55555555555556
+      },
+      "0_to_2": {
+        "total": 73,
+        "success": 13,
+        "success_rate": 17.80821917808219
+      },
+      "below_-4": {
+        "total": 32,
+        "success": 4,
+        "success_rate": 12.5
+      },
+      "2_to_4": {
+        "total": 55,
+        "success": 5,
+        "success_rate": 9.090909090909092
+      },
+      "above_4": {
+        "total": 31,
+        "success": 2,
+        "success_rate": 6.451612903225806
+      },
+      "-2_to_0": {
+        "total": 46,
+        "success": 33,
+        "success_rate": 71.73913043478261
+      }
+    },
+    "experiment": "A_R6_wind75",
+    "round_id": "playground6",
+    "seed": 2,
+    "overrides": {
+      "wind": {
+        "max_speed": 7.5
+      }
+    },
+    "elapsed_minutes": 14.971006671666666,
+    "model_path": "./rocket\\checkpoints\\rocket_targeted_optimization\\20261208_125744\\A_R6_wind75\\checkpoint_2026120024_20261208_131106_1350000_score_61.8.zip"
+  },
+  {
+    "mean_score": 77.29628959199673,
+    "std_score": 69.21466895299722,
+    "ranking_score": 70.37482269669701,
+    "success_rate": 49.0,
+    "wind_groups": {
+      "-4_to_-2": {
+        "total": 63,
+        "success": 54,
+        "success_rate": 85.71428571428571
+      },
+      "0_to_2": {
+        "total": 73,
+        "success": 32,
+        "success_rate": 43.83561643835616
+      },
+      "below_-4": {
+        "total": 32,
+        "success": 22,
+        "success_rate": 68.75
+      },
+      "2_to_4": {
+        "total": 55,
+        "success": 0,
+        "success_rate": 0.0
+      },
+      "above_4": {
+        "total": 31,
+        "success": 0,
+        "success_rate": 0.0
+      },
+      "-2_to_0": {
+        "total": 46,
+        "success": 39,
+        "success_rate": 84.78260869565217
+      }
+    },
+    "experiment": "B_R6_speed20",
+    "round_id": "playground6",
+    "seed": 2,
+    "overrides": {
+      "reward": {
+        "shaping_w_speed": 20.0
+      }
+    },
+    "elapsed_minutes": 14.435904881666666,
+    "model_path": "./rocket\\checkpoints\\rocket_targeted_optimization\\20261208_125744\\B_R6_speed20\\checkpoint_2026120024_20261208_132616_1400000_score_77.8.zip"
+  },
+  {
+    "mean_score": -0.07940499999999864,
+    "std_score": 0.09815849288268315,
+    "ranking_score": -0.08922084928826696,
+    "success_rate": 0.0,
+    "wind_groups": {
+      "-4_to_-2": {
+        "total": 63,
+        "success": 0,
+        "success_rate": 0.0
+      },
+      "0_to_2": {
+        "total": 73,
+        "success": 0,
+        "success_rate": 0.0
+      },
+      "below_-4": {
+        "total": 32,
+        "success": 0,
+        "success_rate": 0.0
+      },
+      "2_to_4": {
+        "total": 55,
+        "success": 0,
+        "success_rate": 0.0
+      },
+      "above_4": {
+        "total": 31,
+        "success": 0,
+        "success_rate": 0.0
+      },
+      "-2_to_0": {
+        "total": 46,
+        "success": 0,
+        "success_rate": 0.0
+      }
+    },
+    "experiment": "C_R6_combined",
+    "round_id": "playground6",
+    "seed": 2,
+    "overrides": {
+      "wind": {
+        "max_speed": 7.5
+      },
+      "reward": {
+        "shaping_w_speed": 20.0
+      }
+    },
+    "elapsed_minutes": 13.841180846666665,
+    "model_path": "./rocket\\checkpoints\\rocket_targeted_optimization\\20261208_125744\\C_R6_combined\\checkpoint_2026120024_20261208_133017_250000_score_-0.1.zip"
+  },
+  {
+    "mean_score": 70.7348885545216,
+    "std_score": 68.24115435701057,
+    "ranking_score": 63.91077311882054,
+    "success_rate": 46.33333333333333,
+    "wind_groups": {
+      "below_-4": {
+        "total": 76,
+        "success": 23,
+        "success_rate": 30.263157894736842
+      },
+      "0_to_2": {
+        "total": 50,
+        "success": 24,
+        "success_rate": 48.0
+      },
+      "2_to_4": {
+        "total": 34,
+        "success": 20,
+        "success_rate": 58.82352941176471
+      },
+      "above_4": {
+        "total": 75,
+        "success": 51,
+        "success_rate": 68.0
+      },
+      "-4_to_-2": {
+        "total": 42,
+        "success": 13,
+        "success_rate": 30.952380952380953
+      },
+      "-2_to_0": {
+        "total": 23,
+        "success": 8,
+        "success_rate": 34.78260869565217
+      }
+    },
+    "experiment": "D_R5_position_randomization",
+    "round_id": "playground5",
+    "seed": 0,
+    "overrides": {
+      "wind": {
+        "max_speed": 12.0
+      },
+      "reward": {
+        "shaping_w_speed": 40.0
+      },
+      "init": {
+        "x_range": [
+          -80.0,
+          80.0
+        ]
+      }
+    },
+    "elapsed_minutes": 9.70331155666667,
+    "model_path": "./rocket\\checkpoints\\rocket_targeted_optimization\\20261208_125744\\D_R5_position_randomization\\checkpoint_2026120024_20261208_134618_500000_score_70.1.zip"
+  }
+]

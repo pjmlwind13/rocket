@@ -1,0 +1,50 @@
+[
+  {
+    "mean_score": 126.85920117092948,
+    "std_score": 52.33665827174368,
+    "ranking_score": 121.62553534375512,
+    "success_rate": 83.0,
+    "experiment": "A_baseline",
+    "gamma": 0.995,
+    "reward_overrides": {},
+    "training_minutes": 11.544290045,
+    "model_path": "./rocket\\checkpoints\\r4_optimization\\20261205_204253\\A_baseline\\checkpoint_2026120024_20261205_205241_850000_score_126.3.zip"
+  },
+  {
+    "mean_score": -0.5270840906374913,
+    "std_score": 1.2540066343222485,
+    "ranking_score": -0.6524847540697162,
+    "success_rate": 0.0,
+    "experiment": "B_high_gamma",
+    "gamma": 0.999,
+    "reward_overrides": {},
+    "training_minutes": 10.284423153333334,
+    "model_path": "./rocket\\checkpoints\\r4_optimization\\20261205_204253\\B_high_gamma\\checkpoint_2026120024_20261205_210514_1000000_score_-0.6.zip"
+  },
+  {
+    "mean_score": 94.52307756533418,
+    "std_score": 60.81833008902315,
+    "ranking_score": 88.44124455643185,
+    "success_rate": 60.5,
+    "experiment": "C_speed_reward",
+    "gamma": 0.995,
+    "reward_overrides": {
+      "shaping_w_speed": 40.0
+    },
+    "training_minutes": 9.081429884999997,
+    "model_path": "./rocket\\checkpoints\\r4_optimization\\20261205_204253\\C_speed_reward\\checkpoint_2026120024_20261205_210920_400000_score_81.3.zip"
+  },
+  {
+    "mean_score": 170.97210685755743,
+    "std_score": 15.429354160967511,
+    "ranking_score": 169.42917144146068,
+    "success_rate": 99.5,
+    "experiment": "D_combined",
+    "gamma": 0.999,
+    "reward_overrides": {
+      "shaping_w_speed": 40.0
+    },
+    "training_minutes": 9.137191016666664,
+    "model_path": "./rocket\\checkpoints\\r4_optimization\\20261205_204253\\D_combined\\checkpoint_2026120024_20261205_212138_700000_score_175.4.zip"
+  }
+]
